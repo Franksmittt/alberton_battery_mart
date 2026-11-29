@@ -9,6 +9,7 @@ Alberton Battery Mart is Alberton's independent multi-brand battery shop. Walk i
 - Hours: Mon–Fri 08:00–17:00, Sat 08:00–12:00, Sun closed
 - Brands: Willard, Exide, Enertec, Power Plus, Eco Plus
 - Google Maps: https://www.google.com/maps/place/Alberton+Battery+Mart/
+- Facebook: https://www.facebook.com/profile.php?id=61550809900538
 
 Fastest service is drive-in at the New Redruth storefront. Do not assume every job is a mobile callout.
 
