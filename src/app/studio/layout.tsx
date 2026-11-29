@@ -1,49 +1,6 @@
 import type { Metadata } from "next";
-import { Bebas_Neue, Inter, Montserrat, Oswald, Poppins, Teko } from "next/font/google";
+import type { CSSProperties } from "react";
 import StudioGate from "@/components/studio/StudioGate";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["100", "300", "400", "500", "700", "800", "900"],
-  style: ["normal", "italic"],
-  variable: "--font-montserrat",
-  display: "swap",
-});
-
-const bebas = Bebas_Neue({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-bebas",
-  display: "swap",
-});
-
-const oswald = Oswald({
-  subsets: ["latin"],
-  weight: ["500", "700"],
-  variable: "--font-oswald",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["300", "400", "600", "700", "800", "900"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["500", "700", "800"],
-  variable: "--font-poppins",
-  display: "swap",
-});
-
-const teko = Teko({
-  subsets: ["latin"],
-  weight: ["500", "700"],
-  variable: "--font-teko",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   robots: {
@@ -53,16 +10,36 @@ export const metadata: Metadata = {
   title: "Studio | Alberton Battery Mart",
 };
 
+/**
+ * Studio fonts are loaded via stylesheet at runtime instead of next/font.
+ * next/font/google fetches CSS at build time and can fail on cold Vercel
+ * builds when Google Fonts parsing returns null (unrelated to customer pages).
+ */
+const STUDIO_FONT_HREF =
+  "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700;800;900&family=Montserrat:ital,wght@0,300;0,400;0,500;0,700;0,800;0,900;1,400&family=Oswald:wght@500;700&family=Poppins:wght@500;700;800&family=Teko:wght@500;700&display=swap";
+
+const studioFontVars = {
+  "--font-montserrat": "'Montserrat', sans-serif",
+  "--font-bebas": "'Bebas Neue', sans-serif",
+  "--font-oswald": "'Oswald', sans-serif",
+  "--font-inter": "'Inter', sans-serif",
+  "--font-poppins": "'Poppins', sans-serif",
+  "--font-teko": "'Teko', sans-serif",
+} as CSSProperties;
+
 export default function StudioLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <div
-      className={`${montserrat.variable} ${oswald.variable} ${inter.variable} ${poppins.variable} ${teko.variable} ${bebas.variable}`}
-    >
-      <StudioGate>{children}</StudioGate>
-    </div>
+    <>
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      <link rel="stylesheet" href={STUDIO_FONT_HREF} />
+      <div style={studioFontVars}>
+        <StudioGate>{children}</StudioGate>
+      </div>
+    </>
   );
 }
