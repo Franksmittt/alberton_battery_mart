@@ -25,6 +25,8 @@ export const STORE_MAPS_URL = `https://www.google.com/maps/search/?api=1&query=$
 export const STORE_DIRECTIONS_URL = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(STORE_ADDRESS_LINE)}`;
 export const GOOGLE_BUSINESS_PROFILE_URL =
   "https://www.google.com/maps/place/Alberton+Battery+Mart/";
+export const FACEBOOK_PAGE_URL =
+  "https://www.facebook.com/profile.php?id=61550809900538";
 export const WIKIPEDIA_ALBERTON_URL =
   "https://en.wikipedia.org/wiki/Alberton,_South_Africa";
 export const STORE_MAPS_EMBED =
@@ -80,6 +82,7 @@ export const BUSINESS_CONTACT = {
 export const BUSINESS_SAME_AS = [
   GOOGLE_BUSINESS_PROFILE_URL,
   STORE_MAPS_URL,
+  FACEBOOK_PAGE_URL,
   WHATSAPP_URL,
 ];
 

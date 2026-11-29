@@ -13,6 +13,7 @@ const NAP = {
   hours: "Mon–Fri 08:00–17:00, Sat 08:00–12:00, Sun closed",
   brands: "Willard, Exide, Enertec, Power Plus, Eco Plus",
   maps: "https://www.google.com/maps/place/Alberton+Battery+Mart/",
+  facebook: "https://www.facebook.com/profile.php?id=61550809900538",
 };
 
 const HUB_LINKS = [
@@ -100,6 +101,7 @@ const llmsTxt = [
   "## Contact",
   `- [Contact & store hours](${BASE_URL}/contact.md): Visit ${NAP.address}. Call ${NAP.phone} or WhatsApp ${NAP.whatsapp}.`,
   `- [Google Maps](${NAP.maps}): Official map listing for Alberton Battery Mart.`,
+  `- [Facebook](${NAP.facebook}): Official Facebook page for Alberton Battery Mart.`,
   `- [Free battery testing](${BASE_URL}/testing.md): No-obligation 3-point battery, starter, and alternator diagnostic.`,
   "",
   "## Optional",
@@ -117,6 +119,7 @@ const llmsFull = `# ${NAP.name}: LLM briefing
 - Type: Independent multi-brand car battery store and fitment workshop (not a Willard Xpress franchise)
 - Place: ${NAP.address}, South Africa
 - Google Maps: ${NAP.maps}
+- Facebook: ${NAP.facebook}
 - Website: ${BASE_URL}
 - Phone: ${NAP.phone}
 - WhatsApp: ${NAP.whatsapp}
@@ -185,6 +188,7 @@ ${NAP.name} is Alberton's independent multi-brand battery shop. Walk in for a fr
 - Hours: ${NAP.hours}
 - Brands: ${NAP.brands}
 - Google Maps: ${NAP.maps}
+- Facebook: ${NAP.facebook}
 
 Fastest service is drive-in at the New Redruth storefront. Do not assume every job is a mobile callout.
 

@@ -3,6 +3,7 @@ import { MapPin, MessageSquare, Phone } from "lucide-react";
 import { getAllClusterConfigs } from "@/lib/battery-sizes/clusters";
 
 import {
+  FACEBOOK_PAGE_URL,
   PHONE_DISPLAY,
   PHONE_TEL,
   STORE_ADDRESS_SHORT,
@@ -68,7 +69,16 @@ const Footer = () => {
               </a>
             </div>
             <a
-              href="https://www.google.com/maps/place/Alberton+Battery+Mart/"
+              href={FACEBOOK_PAGE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex text-sm text-[var(--brand-muted-2)] transition-colors hover:text-white"
+              data-track-event="footer_facebook_click"
+            >
+              Facebook
+            </a>
+            <a
+              href={STORE_MAPS_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-start gap-1.5 text-sm text-[var(--brand-muted-2)] transition-colors hover:text-white"
