@@ -1,0 +1,790 @@
+================================================================================
+ALBERTON BATTERY MART — FULL WEBSITE AUDIT DOSSIER
+Date: 2026-12-01 (Africa/Johannesburg)
+Site: https://www.albertonbatterymart.co.za
+Repo: github.com/Franksmittt/alberton_battery_mart (Vercel project abm2)
+Primary enemy (organic/local): Global Batteries, 6 Voortrekker Rd, New Redruth
+Secondary: First Battery Centre / Battery Centre cluster
+Method: full codebase inventory + live HTML fetches of money pages (2026-12-01)
+================================================================================
+
+0. EXECUTIVE WAR BRIEF
+--------------------------------------------------------------------------------
+WHAT THE SITE IS GOOD AT
+- Real multi-brand catalog with fitted/scrap pricing on size hubs and product IDs
+  (Willard / Exide / Enertec / Power Plus / Eco Plus) — this is the knife Global
+  cannot honestly copy if they push Novax/house-brand economics.
+- Physical store NAP is mostly centralized in src/lib/seo-constants.ts and repeated
+  correctly as 28 St Columb Rd, New Redruth, Alberton, 1450 / 010 109 6211 /
+  WhatsApp 082 304 6926.
+- Strong technical surface: robots + 4 sitemaps (~708 + 314 + 62 + 16 URLs),
+  LocalBusiness/AutoPartsStore schema sitewide, size-cluster SEO factory,
+  suburb/service/vehicle/blog matrix, sticky mobile Call/WhatsApp/Map CTAs,
+  GTM + Google Ads conversion wiring for call / directions / WhatsApp.
+- /visit exists and is better than most battery sites: directions from key suburbs,
+  parking copy, HowTo + FAQ schema, map embed, walk-in process.
+
+WHERE WE LOSE TO GLOBAL (WEBSITE + LOCAL REALITY)
+- Global owns Voortrekker Road visibility (main-road discovery). ABM is one quiet
+  turn off Voortrekker — brilliant for parking, weak if /visit and GBP don't
+  over-explain "how to find us" + "park at door".
+- Large parts of the URL graph still sell MOBILE-FIRST ("Mobile Battery Replacement
+  in X", "We Come to You in 30 Mins") while the business strategy and llms.txt say
+  DRIVE-IN FIRST. That confuses Google entity understanding and panicking buyers.
+- Claim contradictions on callout fee and response time will burn trust and Ads
+  quality if Google/Ads policy ever samples the copy.
+- Massive thin/doorway risk: ~186 size-cluster URLs + 62 service×area + suburb
+  pages with formula copy. Global does not need that many pages to win Maps.
+- No Privacy/Terms/POPIA pages (footer links are href="#"; /privacy /terms /popia
+  404). Trust/compliance hole.
+- /test-map-hidden is publicly indexable with homepage canonical — junk signal.
+- Home H1 is search-widget copy ("What battery are you looking for?") not a
+  local money H1. Brand is an eyebrow, not the hero sentence a distressed buyer
+  scans in 2 seconds.
+
+#1 ORGANIC UNLOCK (14–30 DAYS)
+Force ONE positioning system across titles/H1s/schema/local pages:
+  "Drive-in battery shop at 28 St Columb Rd (one turn off Voortrekker) —
+   free Midtronics test, same-day fitment, named brands, mobile only if the car
+   cannot move."
+Then harden /visit + top suburb pages as walk-in landers (not mobile clones),
+and kill/merge the worst doorway duplicates.
+
+#1 CONVERSION UNLOCK (THIS WEEK)
+One honest callout/fee/response policy + emergency page rewrite + sticky CTA
+message variants ("Dead battery? Call now / WhatsApp pin / Drive to St Columb")
+so panic traffic is not promised 30 minutes when the rest of the site says 45–60
+and FAQ says callout is paid while service pages say free within 10km.
+
+TOP 10 CHANGES BY IMPACT
+14 DAYS
+  1) Unify callout fee + response-time claims (FAQ vs service-pages vs emergency).
+  2) Rewrite /emergency-battery-replacement* off "30 Mins" unless ops can prove it.
+  3) Reposition /local/meyersdal + /local/new-redruth + /local/alberton-central
+     to drive-in primary (match dynamic local/[area] intent).
+  4) noindex /test-map-hidden; fix Privacy/Terms/POPIA footer dead ends.
+  5) Home H1 + above-fold: brand + "Drive in · free test · fitted today" + NAP.
+
+30 DAYS
+  6) Upgrade /visit as the #1 organic+ads lander (photos of parking/door, GBP
+     review proof, Voortrekker → St Columb micro-map, hours/open badge).
+  7) Prune or consolidate size×suburb and service×area doorway pages; keep
+     hubs + top 8 suburbs unique.
+  8) Weaponize multi-brand vs house-brand: comparison modules on home, warranty,
+     AGM, and top size hubs (Willard/Exide/Enertec vs cheap unknown).
+  9) Add real review/rating module fed by GBP (or honest review CTA only — no
+     fake AggregateRating).
+
+90 DAYS
+ 10) Publish proof content cadence: bakkie/Hilux/Ranger, dead-battery Alberton,
+     AGM coding, fitted price tables, suburb walk-in guides — and internal-link
+     them into money pages like a system, not a blog pile.
+
+================================================================================
+1. SITE IDENTITY & STACK
+--------------------------------------------------------------------------------
+Repo path (this environment): /workspace
+GitHub: Franksmittt/alberton_battery_mart
+Package name: abm2
+Framework: Next.js 14.2.3 App Router + React 18 + TypeScript + Tailwind + shadcn/Radix
+Hosting: Vercel project "abm2" (team endpointmedia)
+Domains (verified production):
+  - www.albertonbatterymart.co.za (primary)
+  - albertonbatterymart.co.za → redirects to www
+  - abm2-jade.vercel.app / abm2-endpointmedia.vercel.app
+SSL: HTTPS live (OK)
+CMS: NONE. Content is in-repo TS/TSX/JSON/MD (+ admin-editable products.json /
+  Vercel Blob for prices).
+Images: next/image with images.unoptimized:true (Vercel optimizer 402 workaround)
+  → compression/CDN optimization risk for CWV.
+
+Analytics / tags (code + live home HTML):
+  - GTM: injected when NEXT_PUBLIC_GTM_ID valid (live home contains GTM)
+  - Google Ads gtag: AW-969671559 default / env override
+  - Conversion action IDs for call + directions (WhatsApp action ID optional/env)
+  - dataLayer events: phone_call_click, map_directions_click, whatsapp_click,
+    cta_click, virtual_page_view (RouteChangeTracker)
+  - Meta / Facebook Pixel: NOT present (Facebook page URL only in sameAs/footer)
+  - Call tracking number provider: NOT found (direct tel:0101096211)
+
+Forms / WhatsApp / click-to-call:
+  - ContactForm → Web3Forms (NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY)
+  - Quote page reuses ContactForm
+  - WhatsApp: wa.me/27823046926 with prefill; /whatsapp redirect in next.config
+  - Sticky mobile footer: Call / WA Quote / Map + open-now badge
+  - Header desktop: Call / WhatsApp / Directions
+
+Key env-driven config (.env.example — values not dumped):
+  NEXT_PUBLIC_GTM_ID, NEXT_PUBLIC_GOOGLE_ADS_ID,
+  NEXT_PUBLIC_GOOGLE_ADS_*_CONVERSION_ACTION_ID / LABEL,
+  NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY, RESEND_API_KEY,
+  ADMIN_PASSWORD, BLOB_* for product price persistence,
+  NEXT_PUBLIC_HOMEPAGE_HERO_VARIANT (A/B copy)
+
+================================================================================
+2. COMPLETE URL / PAGE INVENTORY
+--------------------------------------------------------------------------------
+Legend: Index? based on robots.txt + page robots meta where checked.
+Template = primary page.tsx / data driver.
+
+A) HOME
+Path: /
+Purpose: Drive-in shop + stock search + hub links
+Template: src/app/page.tsx + many dynamic home components
+Indexable: yes
+H1 (live): brand eyebrow + "What battery are you looking for?" (control variant)
+Title: Alberton Battery Mart | Car Batteries, Testing & Fitment
+Meta: Drive in to 28 St Columb Rd… free Midtronics test…
+Canonical: https://www.albertonbatterymart.co.za
+CTAs: search, Call/WhatsApp/Directions (header+sticky), Visit, size hubs, products
+Risk: H1 is tool-copy not local money query; heavy JS sections
+
+B) VISIT / LOCATION
+Path: /visit  (aliases /drive-in /store /how-to-find-us → /visit)
+Purpose: Physical arrival instructions — SHOULD be #1 lander vs Global main-road
+Template: src/app/visit/page.tsx + src/data/drive-in.ts
+Indexable: yes
+H1: Visit the shop at 28 St Columb Rd
+Title: Visit Alberton Battery Mart | 28 St Columb Rd
+CTAs: AuthorityPageShell trackingPrefix=visit (call/WA/directions), map iframe
+Risk: Needs more proof photos; still competes with /contact for "hours/location"
+
+Path: /contact
+Purpose: NAP + hours + form
+Template: contact/page.tsx + ContactPageContent
+H1: Contact Alberton's Battery Experts (weaker than Visit H1)
+Title overlaps visit intent ("Visit … Hours")
+Risk: Intent cannibalization with /visit
+
+C) SERVICES (CORE)
+/services — drive-in testing & fitment hub (good positioning)
+/testing — free 3-point Midtronics test
+/fitment — free professional fitment
+/agm-battery /efb-battery /start-stop-battery — tech/spec money pages
+/warranty — up to 36 months named brands
+/recycle-battery — scrap take-in
+/mobile-battery-fitment-alberton — mobile offer (45–60 min)
+/emergency-battery-replacement — PANIC lander (claims 30 mins) **WEAK/RISKY**
+/emergency-battery-replacement-alberton — sister emergency URL (sitemap)
+/deep-cycle — inverter/deep cycle
+/golf-cart-batteries (+ lead-acid, lithium-conversion) — niche expansion
+/quote — form friction path
+/faq — FAQ hub
+/why-car-batteries-fail /car-battery-guide — education money-adjacent
+/reviews — Google review push
+/about /disclosure — entity/trust
+/services/[service]/[area] — 62 URLs from src/data/service-pages.ts
+  Examples: /services/mobile-battery-replacement/meyersdal,
+  /services/free-battery-testing/alberton, emergency-jump-start/*, etc.
+
+D) PRODUCTS / SIZES
+/products, /products/all, /products/results?q=
+/products/type/{automotive,deep-cycle,motorcycle,performance,truck-commercial,truck-motorcycle}
+/products/brand/{willard,exide,enertec,power-plus,eco-plus}
+/products/id/[id] — ~171 SKUs (runtime catalog)
+/products/size/[code] — force-dynamic size listings
+/products/[slug] — long-form: willard-652, exide-668p, willard-658
+Size-cluster factory (src/lib/battery-sizes):
+  Codes: 619,628,646,652,668,658,657,616
+  Hubs: /{code}-car-battery, -price, -battery-specs, -battery-dimensions (32)
+  Segments: /{code}-car-battery/{suburb|brand-*} (~154)
+Live example /619-car-battery: priced from R1 450 fitted, Product schema, strong CTA
+
+E) VEHICLES
+/vehicles/[make] — toyota, ford, volkswagen, mercedes, bmw, audi, land-rover, suzuki
+/vehicles/[make]/[model] — 14 models (Hilux, Fortuner, Ranger, Polo Vivo, etc.)
+Redirects: /bmw-battery → /vehicles/bmw, /mercedes-battery → /vehicles/mercedes
+
+F) LOCAL / SUBURB
+/local hub
+Static overrides (mobile-tilted titles live):
+  /local/meyersdal, /local/new-redruth, /local/alberton-central
+Dynamic /local/[area] from LOCAL_AREAS (16) — titles "Car Batteries in {Area}"
+  brackenhurst, brackendowns, randhart, verwoerdpark, alrode, alberante,
+  florentia, raceview, south-crest, mayberry-park, general-alberts-park,
+  eden-park, alberton-north, newmarket-park, elandshaven, albertsdal
+Also size×suburb segments and service×area pages covering same suburbs
+Proof pages /proof/[slug] (3 stories)
+
+G) BLOG
+/blog + /blog/[slug] — ~63 unique slugs in src/data/blog-posts.tsx
+Topics: dead battery, AGM/EFB, BMW coding, brand comparisons, vehicle guides
+Risk: several posts reinforce mobile/stranded messaging that fights walk-in strategy
+
+H) LEGAL / OTHER / PRIVATE
+/disclosure — exists (competitor naming caution)
+Privacy / Terms / POPIA — FOOTER ONLY as href="#"; routes 404
+/admin, /admin/login — disallowed in robots
+/studio, /studio/marketing — disallowed
+/login → /studio
+/test-map-hidden — public, indexable robots on live HTML, canonical=homepage **BUG**
+APIs under /api/* (admin auth, products, feeds, revalidate, willard-fitment, proxy-image)
+Markdown mirrors in /public/*.md + llms.txt / llms-full.txt (good for AI crawlers)
+
+INDEXATION NOTES
+- robots.txt: Allow / ; Disallow admin/studio/private + sort/filter/page/utm query junk
+- Allows AI crawlers section (GPTBot etc. continued in file)
+- Sitemap.xml ~708 URLs; products 314; services 62; local 16
+- Many cluster/service URLs are indexable by design — doorway risk, not accidental noindex
+
+================================================================================
+3. INFORMATION ARCHITECTURE & INTERNAL LINKING
+--------------------------------------------------------------------------------
+NAV (src/lib/nav-constants.ts + Header/MobileNav)
+- Mobile drawer: Home, Visit, Products, Warranty, Services, Contact + Visit CTA
+- Desktop: Visit / Automotive / Start-Stop / Warranty + brand links + search
+- Mega categories: types, size clusters, visit/services
+- Sticky mobile: Search / Call / WhatsApp / Map
+
+FOOTER
+- Shop links, 8 area links + /local, size hub codes, testing/recycle/fail/reviews
+- Privacy/Terms/POPIA dead (#)
+- Endpoint Media credit
+
+HUB vs SPOKE
+Intended money hubs: / , /visit , /services , /testing , /fitment , /agm-battery ,
+  /start-stop-battery , /warranty , size hubs /{code}-car-battery , /products ,
+  vehicle makes, /local
+Spokes: size×suburb, brand segments, service×area, blog, proof
+
+REALITY CHECK
+- Linking system is better than a random blog pile: footer size codes, RelatedContent,
+  IntentLinks, LocalDemandLinks, ServiceSizeClusterLinks exist.
+- BUT intent is split: many spokes push mobile fitment H1s while hubs push drive-in.
+- Orphans/low-link risks: golf-cart tree, some proof pages, deep blog posts,
+  /test-map-hidden, long-tail service×area duplicates of /local/{area}.
+- Dead ends: Privacy/Terms/POPIA # links; form success paths depend on Web3Forms key.
+- Alberton + suburb + size + vehicle is PRESENT as a money system — overbuilt and
+  partially contradictory, not missing.
+
+================================================================================
+4. LOCAL SEO / NAP / ENTITY CONSISTENCY
+--------------------------------------------------------------------------------
+CANONICAL NAP (seo-constants + live)
+- Name: Alberton Battery Mart
+- Address: 28 St Columb Rd, New Redruth, Alberton, 1450
+- Phone display: 010 109 6211 | tel: 0101096211 | E.164 schema: +27101096211
+- WhatsApp display: 082 304 6926 | E164: 27823046926 | wa.me/27823046926
+- Hours floor: Mon–Fri 08:00–17:00 | Sat 08:00–12:00 | Sun Closed
+- Phones from 07:30 weekdays (copy + Organization contactPoint opens 07:30)
+- Geo: -26.282914, 28.121323
+- Maps: Google place URL + search/dir URLs + embed
+- sameAs: GBP, maps search, Facebook, WhatsApp URL
+
+VARIANTS FOUND (mostly OK formatting drift)
+- STORE_HOURS_DISPLAY vs STORE_HOURS_DISPLAY_LONG (en-dash vs "8:00am")
+- Address short vs line with postal code
+- Hardcoded phone strings in some pages (meyersdal emergency constants) match canonical
+
+WHATSAPP / PHONE MISMATCHES
+- No second WhatsApp number found in src/ constants/CTAs — GOOD
+- Prefill text variants exist (quote vs callout request) — fine
+- UNKNOWN: whether GBP phone matches 010 109 6211 exactly (check GBP dashboard)
+
+HOURS / ENTITY DRIFT
+- Shop floor 08:00 vs phones 07:30 is explained in copy — keep consistent everywhere
+- Schema LocalBusiness openingHours = 08:00; Organization contactPoint = 07:30
+  (intentional but easy to misread in rich results)
+
+SUBURB PAGE QUALITY
+- Dynamic /local/[area]: unique roads/landmarks/vehicles/FAQ per suburb in
+  src/data/local-areas.ts — better than pure spun filler, still template-thin.
+- Static Meyersdal/New Redruth/Alberton Central: stronger custom copy but
+  MOBILE-TITLED ("Mobile Battery Replacement Meyersdal") while dynamic metadata
+  for other suburbs is drive-in ("Car Batteries in Brackenhurst").
+- Live /local/meyersdal meta still mobile-first; dynamic template description is
+  drive-in — split brain.
+- Response windows in data: mostly 45-60 minutes (Randhart 40-55).
+
+LOCALITY BLEED
+- SERVICE_AREAS / STRUCTURED_AREA_SERVED stay Alberton-centric — no Katlehong
+  tags found in src/ seo constants.
+- Eden Park / Mayberry Park / General Alberts Park included — confirm ops actually
+  services these before promising callouts.
+- Golf cart / estate content may stretch beyond New Redruth walk-in story.
+
+VISIT vs GLOBAL MAIN-ROAD
+- /visit correctly sells "one quiet turn off Voortrekker", park at shopfront.
+- Still under-weaponized vs Global's 6 Voortrekker Rd: needs photo proof,
+  "don't queue on the main road" contrast WITHOUT trademark-violating attack ads,
+  and GBP posts that repeat the turn-by-turn.
+
+================================================================================
+5. ON-PAGE SEO QUALITY (MONEY PAGES FIRST)
+--------------------------------------------------------------------------------
+HOME / — OK / WEAK H1
+- Intent: mixed search + visit. Control H1 is catalog search, not "car battery
+  Alberton / drive-in New Redruth".
+- Proof: product grid with scrap pricing, open badge, map embed, FAQ.
+- CTA: strong sticky + header. Conversion: Strong chrome, Weak first-screen message.
+- Cannibalization: competes with /visit and /products for attention.
+
+/VISIT — STRONG structure, needs proof assets
+- Intent match excellent for walk-in.
+- Unique directions, parking, what-to-bring, HowTo schema.
+- CTA: Strong. Photos of door/parking: UNKNOWN/weak from code (map iframe only).
+
+/CONTACT — OK but cannibalizes Visit
+- H1 "Contact Alberton's Battery Experts" is soft.
+- Form friction higher than tel/WA for panic users.
+
+/SERVICES — STRONG drive-in framing live
+/TESTING — STRONG free diagnostic offer
+/FITMENT — STRONG free fitment + warranty validation
+
+/AGM-BATTERY — STRONG topical (BMS coding, start-stop) — key vs Global if they
+  push wrong flooded batteries into AGM trays.
+
+/MOBILE-BATTERY-FITMENT-ALBERTON — OK for stranded intent; 45–60 min honest-ish
+/EMERGENCY-BATTERY-REPLACEMENT — WEAK/RISKY
+  - Title/H1/schema promise 30 minutes
+  - Conflicts with mobile page + local data (45–60)
+  - Pushes mobile over drive-in for users who could still limp to St Columb
+
+TOP VEHICLE: /vehicles/toyota/hilux-3-0-d4d — STRONG intent (diesel CCA/Ah)
+  Needs clearer fitted price module + scrap note + Visit CTA above fold.
+
+TOP SIZE: /619-car-battery — STRONG (stock + from-price + free fitment)
+  Segment /619-car-battery/meyersdal — OK but doorway-ish; H1 mobile fitment.
+
+TOP LOCAL: /local/brackenhurst (dynamic) — OK unique bits, still template
+  /local/meyersdal (static) — deeper but wrong primary intent vs walk-in strategy
+
+================================================================================
+6. CONTENT & TOPICAL AUTHORITY VS GLOBAL
+--------------------------------------------------------------------------------
+TOPICS WE ALREADY OWN (ON-SITE)
+- Size-code education (616–668 matrix)
+- AGM / EFB / start-stop / BMW coding posts + pages
+- Multi-brand catalog + warranty months
+- Suburb/service coverage blanket
+- Drive-in process + Midtronics honesty testing messaging (in hubs/llms)
+- Bakkie/SUV vehicle spokes (Hilux, Ranger, Fortuner, Amarok)
+- Scrap/recycle, deep-cycle/load-shedding, golf cart niche
+
+MISSING / UNDERBUILT FOR DISTRESSED ALBERTON BUYERS
+- Crystal-clear "fitted price with scrap" tables on home + visit (anchors exist
+  for Power Plus R1,150 / Eco Plus R1,050 but panic users need common 619/652/658)
+- "Dead battery Alberton — can I drive in or do I need callout?" decision page
+  (pieces exist across blog/emergency/mobile — not one decisive lander)
+- Side-by-side Willard vs Exide vs house-brand honesty module on money pages
+- Parking/door photo proof + short Voortrekker→St Columb video/GIF
+- After-hours / Saturday reality page (business decision)
+- Truck/Alrode fleet landing sharper than service matrix page
+- Tyre-clinic adjacency / cross-traffic angle: mentioned in strategy talk, not a
+  clean on-site conversion module (UNKNOWN commercial relationship — confirm)
+
+THIN / MERGE CANDIDATES
+- Duplicate emergency URLs
+- service×area pages that clone /local/{area} mobile copy
+- size×suburb pages beyond top suburbs
+- Overlapping AGM blog posts (2025 guide vs older guide)
+- /contact vs /visit overlap
+
+BLOG vs MONEY-PAGE BALANCE
+- Blog is large (~63). Useful for topical authority but several posts teach users
+  that "visit our branch fails stranded drivers" / mobile-first narratives that
+  undercut the walk-in counter strategy. Re-edit or noindex the worst conflict posts.
+
+BRAND INDEPENDENCE vs GLOBAL/NOVAX
+- Disclosure page already cautions competitor naming — good.
+- Weaponize: "We test first. We stock named brands. We tell you if you don't need
+  a battery." Put that above fold on home, visit, testing, warranty — not buried.
+
+================================================================================
+7. CONVERSION PATH AUDIT (PHONE / WHATSAPP / QUEUE)
+--------------------------------------------------------------------------------
+PATH MAP
+Google (organic/Maps/Ads) → page → tel:0101096211 / wa.me/27823046926 /
+  STORE_DIRECTIONS_URL → arrive 28 St Columb → free test → fit → pay scrap price
+
+MOBILE UX
+- Click-to-call: YES (header + sticky + many CTAs)
+- WhatsApp deep links + prefill: YES
+- Sticky mobile CTAs: YES (Call / WA / Map) + open-now badge — STRONG
+- Form friction: Contact/Quote via Web3Forms — OK secondary; panic users should
+  not be pushed to forms first
+- Price transparency: size hubs + product cards show fitted scrap prices — STRONG
+  where catalog loaded; home anchors Power/Eco Plus
+- Hours clarity: generally good; open badge helps
+- Free test / same-day fit / park at door: present in visit/home — needs visuals
+
+CONTRADICTIONS (CONVERSION KILLERS)
+1) Callout fee:
+   - FaqPageContent / FaqSection / llms: callout includes travel fee; testing/fitment free
+   - service-pages.ts FAQ: free within 10km with battery purchase; else R150
+   → Pick ONE policy. Publish everywhere.
+2) Response time:
+   - Emergency pages: 30 minutes
+   - Mobile fitment + local data + Meyersdal FAQ: 45–60 minutes
+   - TestimonialSection quote: "under 30 minutes" (anecdote vs policy)
+3) Walk-in vs mobile:
+   - llms + visit + services hub: drive-in first
+   - local static heroes + emergency + many cluster segments: mobile first
+4) Free claims: "free fitment/testing" is consistent; "free callout" is NOT
+
+PAGE CONVERSION RATINGS
+/ — Strong chrome / Weak message
+/visit — Strong
+/contact — OK
+/services /testing /fitment — Strong
+/agm-battery /warranty /619-car-battery — Strong
+/mobile-battery-fitment-alberton — OK
+/emergency-battery-replacement — Weak (overpromise)
+/local/meyersdal — OK CTAs / Weak strategic intent
+/local/[other] — OK
+/products/id/* — Strong if price+stock visible
+/quote — Weak for panic (form)
+/blog/* — Weak conversion density vs money pages
+
+PAGE SPEED / UX BLOCKERS
+- images.unoptimized:true → large static images likely
+- Heavy homepage dynamic imports + map + product grid
+- Inter font (OK) but large HTML payloads observed on live fetches
+- UNKNOWN: field LCP/CLS numbers (run Lighthouse/CrUX; scripts audit:hub:lighthouse exist)
+
+================================================================================
+8. TECHNICAL SEO
+--------------------------------------------------------------------------------
+robots.txt: present, sane disallows for admin/studio + faceted query params
+sitemap.xml: ~708 URLs, lastmod stamped live; plus products/services/local maps
+canonical: buildPageMetadata/canonicalFor used widely; money pages checked OK
+www + https: apex redirects to www (Vercel domain config)
+redirects: extensive in next.config.mjs (fitment typos, brands, agm/efb aliases,
+  drive-in→visit, whatsapp external, etc.) — good hygiene
+trailing slash: Next default (no trailing) — OK
+
+STATUS SAMPLE (live 2026-12-01)
+200: /, /visit, /contact, /services, /testing, /fitment, /agm-battery,
+  /mobile-battery-fitment-alberton, /emergency-battery-replacement,
+  /local/meyersdal, /local/brackenhurst, /local/alrode, /619-car-battery,
+  /619-car-battery/meyersdal, /vehicles/toyota/hilux-3-0-d4d, /blog, /reviews,
+  /golf-cart-batteries, /products/brand/willard, proof pages, service matrix pages
+404: /privacy, /terms, /popia
+
+INDEXATION CONTROLS
+- Accidental index risk: /test-map-hidden (live robots index,follow; canonical home)
+- Admin/studio disallowed — good
+- No hreflang (single en-ZA site — fine)
+
+HEADINGS
+- Home H1 diluted by eyebrow+search prompt
+- Some pages append brand in title cleanly via normalizeDocumentTitle
+
+IMAGES
+- next/image used but unoptimized globally
+- Product PNGs / og-image — compression unknown
+- Alt text: present on many product/OG paths; not fully audited per image
+
+CWV RISKS
+- Unoptimized images, map embeds, sticky bars, GTM/Ads scripts (deferred somewhat)
+- Client components on critical paths (sticky footer, maps)
+
+JS-RENDERED CONTENT
+- Core NAP/H1/titles present in initial HTML on sampled pages (SSR) — good
+- Some grids/widgets dynamically imported — ensure key copy stays in SSR
+
+HTTPS / MIXED CONTENT
+- Site HTTPS; embed Google Maps HTTPS — OK from sample
+
+================================================================================
+9. STRUCTURED DATA / SCHEMA
+--------------------------------------------------------------------------------
+EXISTS TODAY
+- Sitewide: LocalBusiness+AutoPartsStore+AutoRepair, Organization, WebSite+SearchAction
+- Page: WebPage / FAQPage / HowTo (visit) / Service / Product / BreadcrumbList /
+  Collection patterns via helpers
+- Helpers: src/lib/seo/schema.ts, JsonLd, PageJsonLd, ProductSchema, FaqSchema,
+  BreadcrumbSchema
+
+STRENGTHS
+- NAP, geo, openingHoursSpecification, areaServed, brand list, hasOfferCatalog,
+  sameAs, telephone, email, currenciesAccepted ZAR
+
+GAPS / RISKS
+- priceRange set to "RR" (weak/odd)
+- No aggregateRating in root LocalBusiness (correct unless using real review data)
+- Duplicate LocalBusiness nodes on some local pages (sitewide + page-level @id same)
+- Emergency Service schema repeats 30-minute claim
+- Product schema on size hubs — ensure price/availability match live catalog
+- Missing dedicated AutoRepair Service schema for "free Midtronics test" as offer
+  with clear price=0
+
+SHOULD ADD / FIX
+- Single policy-backed Service offer for MobileCallout with price/conditions
+- Review/Rating only if GBP API/real feed — else keep review CTA page only
+- Speakable/FAQ already used — keep FAQs factual after policy cleanup
+- Remove or noindex test map page so it cannot emit conflicting signals
+
+================================================================================
+10. ANALYTICS & TRACKING ON SITE
+--------------------------------------------------------------------------------
+WHAT FIRES (CODE)
+- phone_call_click, map_directions_click, whatsapp_click (+ conversion_action_id)
+- cta_click / button trackingId system (header-*, mobile-sticky-*, visit-*, etc.)
+- virtual_page_view on App Router changes
+- TrackViewItem on product views
+- footer_facebook_click, footer_reviews_click data-track-event
+- Google Ads gtag config AW-969671559
+
+MISSING FOR "REAL LEAD" MEASUREMENT
+- WhatsApp conversion action ID often unset (optional env)
+- No call-tracking unique number → cannot separate site calls from GBP calls easily
+- Form submit success event depends on Web3Forms + GTM — verify in GTM UI (UNKNOWN)
+- No explicit "directions from /visit" funnel report noted in code
+- No Meta Pixel if social ads used
+
+JUNK / CONFUSION RISKS
+- Dual GTM + direct gtag conversion labels if both enabled carelessly
+- Many trackingIds — fine if GTM maps only primary events
+- A/B homepage hero variant env without analytics annotation
+
+RECOMMENDATIONS (DO NOT IMPLEMENT UNLESS ASKED)
+- Primary events only: phone_call_click, whatsapp_click, map_directions_click,
+  form_submit_success, open_now_true_call
+- One WhatsApp Ads conversion action
+- Annotate page_type (visit/emergency/size/local) on CTA events
+- Confirm GTM fires once per click
+
+================================================================================
+11. COMPETITOR ORGANIC GAP (WEBSITE ANGLE)
+--------------------------------------------------------------------------------
+WHERE GLOBAL LIKELY WINS
+- Maps pack for "battery Alberton / near me" via Voortrekker Rd prominence + reviews
+- Brand recognition / main-road type-in
+- Fast visual discovery while driving past
+(Their website returned 403 to this auditor — competitor on-site depth UNKNOWN;
+ do not invent their rankings.)
+
+WHERE ABM SITE CAN UNIQUELY WIN
+- Multi-brand proof + fitted scrap prices published
+- Free Midtronics honesty testing before selling
+- AGM/EFB/BMS coding expertise pages
+- Parking ease at St Columb (sell hard on /visit + GBP)
+- Suburb + size + vehicle depth IF quality-controlled (not spam)
+- Independent retailer disclosure vs house-brand pressure narrative
+- WhatsApp quote + open-now sticky UX
+
+PAGES TO CREATE / UPGRADE TO ATTACK GAPS
+UPGRADE:
+  /visit (photos, micro-directions, review strip, price anchors)
+  /testing (video of test, "we won't sell if it passes")
+  /local/{top8} → walk-in first, mobile secondary
+  /619|/652|/658|/646 hubs → comparison + scrap fitted table
+  /emergency-* → honest stranded decision tree (drive-in if possible)
+CREATE:
+  /dead-battery-alberton (decision lander)
+  /battery-prices-alberton (scrap-fitted price list lander)
+  /agm-battery-coding-alberton (if not clear enough on /agm-battery)
+  Privacy / Terms / POPIA
+OPTIONAL:
+  /alrode-truck-batteries (fleet-focused, not only service matrix)
+
+================================================================================
+12. TRUST, POLICY & CLAIM SAFETY
+--------------------------------------------------------------------------------
+WARRANTY
+- "Up to 36 months" on Willard EFB / Enertec AGM etc. — keep brand-specific, not
+  blanket every battery. Product cards carry warrantyMonths — good.
+- Ensure invoice/registration claims match manufacturer rules (UNKNOWN ops check)
+
+PRICE CLAIMS
+- Catalog scrap fitted prices + anchors R1,050/R1,150 — must stay current via admin
+- Size hub "from R…" must match cheapest in-stock option
+
+FREE CLAIMS
+- Free test / free fitment: consistent and strong
+- Free callout: CONFLICT — resolve before Ads scale
+
+TRADEMARK / COMPETITOR WORDING
+- disclosure page warns on Global Batteries / Battery Centre / First Battery Centre
+- Do not build attack landing pages stuffed with competitor trademarks
+- Comparative honesty OK if factual and non-misleading
+
+REVIEW DISPLAY
+- /reviews pushes Google review link — OK
+- Do not fabricate stars in schema
+- TestimonialSection includes anecdotal 30-min mobile quote — align with policy
+
+OTHER
+- Privacy/Terms/POPIA missing — POPIA risk for forms collecting personal info
+- After-hours promises on service FAQ ("we do our best") — soft; keep honest
+
+================================================================================
+13. PRIORITIZED CHANGE BACKLOG
+--------------------------------------------------------------------------------
+Columns: ID | Change | Why beats Global / lifts conversions | Effort | Impact | Where | Dependencies
+
+P0 — THIS WEEK
+P0-01 | Unify callout fee copy to one policy | Stops trust/Ads claim risk; clearer WA scripts | S | L | FaqPageContent.tsx, FaqSection.tsx, service-pages.ts, public/*.md, llms compile | Owner decision: free-within-10km vs always fee
+P0-02 | Rewrite emergency 30-min claims to 45–60 or proof SLA | Stops overpromise; aligns mobile landers | S | L | emergency-battery-replacement/page.tsx (+ alberton variant), TestimonialSection if needed | Ops SLA confirmation
+P0-03 | noindex + remove from crawl paths /test-map-hidden | Kills junk canonical-to-home URL | S | M | test-map-hidden/page.tsx (+ robots if needed) | None
+P0-04 | Replace footer Privacy/Terms/POPIA # with real pages or hide | Trust/POPIA for forms | M | M | Footer.tsx + new legal pages | Legal copy from owner
+P0-05 | Home H1 → local money sentence + keep search below | Panic users understand offer instantly | S | L | src/app/page.tsx hero variants | Brand voice OK
+P0-06 | Re-title static /local/meyersdal|/new-redruth|/alberton-central to drive-in primary | Fixes entity/intent split vs Global Maps | S | L | those page.tsx metadata + H1s | Strategy lock: walk-in first
+
+P1 — 30 DAYS
+P1-01 | /visit proof pack (door/parking photos, review strip, price anchors) | Beats main-road confusion; Ads lander quality | M | L | visit/page.tsx, public/images | Photo shoot
+P1-02 | Consolidate duplicate emergency URLs (301 one → canonical) | Crawl budget + message control | S | M | next.config.mjs redirects | Choose winner URL
+P1-03 | Prune size×suburb beyond top suburbs (noindex or ungenerate) | Reduce doorway risk | M | L | battery-sizes routes/clusters | GSC performance export
+P1-04 | Prune/merge service×area clones of local pages | Same | M | M | service-pages.ts | GSC
+P1-05 | Multi-brand vs house-brand module on home/warranty/AGM/size hubs | Organic differentiator vs Global | M | L | new component + page inserts | Legal tone from disclosure
+P1-06 | Dead-battery decision lander + internal links from emergency/blog | Conversion clarity walk-in vs WA pin | M | L | new route + nav links | P0 policy
+P1-07 | Fitted price list lander for top codes | Price transparency wins shoppers | M | L | new page using catalog helpers | Catalog accuracy
+P1-08 | Verify GTM: form_submit + WhatsApp conversion | Measure real leads | S | M | GTM container / env labels | Ads account access
+P1-09 | Re-edit conflicting mobile-first blog posts | Align topical authority with walk-in | M | M | blog-posts.tsx | Editorial
+P1-10 | Contact H1/title differentiate from Visit | Reduce cannibalization | S | S | store-positioning + contact page | None
+
+P2 — 90 DAYS
+P2-01 | CWV pass: re-enable optimized images or external compressor | Rank/UX | L | M | next.config.mjs images + asset pipeline | Vercel image billing/fix
+P2-02 | GBP↔site review sync (real ratings or none) | Local pack trust | L | L | reviews page + optional schema | GBP API / manual process
+P2-03 | Expand only high-value vehicle models (Polo, i20, NP200, Quantum) with unique proof | Capture model queries Global neglects | L | M | vehicle-fitment.ts | Fitment data
+P2-04 | Alrode truck/fleet hub with process photos | B2B wedge | M | M | new page | Sales process
+P2-05 | Golf-cart: keep niche but isolate IA so it doesn't dilute car-battery entity | Focus | S | S | nav + internal links | Demand proof
+P2-06 | Quarterly doorway audit from GSC (impressions/zero clicks) | Maintain quality score | M | M | scripts + GSC | Ongoing
+
+================================================================================
+14. FINAL ORGANIC BLUEPRINT (WEBSITE ONLY)
+--------------------------------------------------------------------------------
+MUST-KEEP
+/, /visit, /services, /testing, /fitment, /agm-battery, /efb-battery,
+/start-stop-battery, /warranty, /products (+ brands/types/id), top size hubs
+(619,628,646,652,658,668,616,657), /local hub + top suburbs, core vehicles
+(Hilux/Ranger/Polo/BMW/Mercedes), /faq, /about, /disclosure, /reviews,
+/recycle-battery, llms.txt mirrors
+
+MUST-MERGE/KILL
+- One emergency URL only
+- /test-map-hidden public indexability
+- Footer # legal links (replace)
+- Low-value size×suburb + service×area duplicates (noindex/ungenerate)
+- Blog posts that train "branch visit fails" without drive-in alternative CTA
+
+MUST-CREATE (suggested slugs)
+- /dead-battery-alberton — stranded decision (call / WA pin / drive-in)
+- /battery-prices-alberton — scrap-fitted price transparency
+- /privacy , /terms , /popia
+- Optional: /agm-coding-alberton , /alrode-truck-batteries
+
+INTERNAL LINKING RULES
+1) Every suburb page → /visit + nearest size hubs + tel/WA
+2) Every size hub → /visit + /testing + matching products + top 3 suburbs only
+3) Every emergency/mobile page → decision: "If the car can move, drive to St Columb"
+4) Every vehicle page → size hub + brand options + /visit
+5) Blog posts must end in money CTAs, not orphan education
+6) Do not link competitor trademark spam
+
+CONTENT CADENCE (WEEKLY)
+- 1 GBP post (already have content/gbp-posts.md patterns) mirroring site claims
+- 1 proof asset (photo of fitment/parking/test screen) onto /visit or size hub
+- 1 money-page improvement (price table, FAQ fix, H1) over new thin blog URL
+- Biweekly: one unique vehicle or AGM coding update with real shop detail
+
+SUCCESS METRICS
+- GSC: queries for "battery Alberton", "619/652 Alberton", suburb+battery,
+  impressions→CTR on /visit and size hubs
+- Calls from site (phone_call_click) and WhatsApps (whatsapp_click)
+- Directions clicks especially from /visit
+- /visit engagement (scroll to map, directions click rate)
+- Suburb landing rankings for top 8 suburbs (not all 16+ at once)
+- Reduced indexed doorway URLs with zero clicks
+- Form submits secondary only
+
+================================================================================
+15. APPENDIX
+--------------------------------------------------------------------------------
+A) FULL ROUTE CLASSES FROM CODE
+Static marketing pages under src/app/*/page.tsx including:
+about, agm-battery, blog, car-battery-guide, contact, deep-cycle, disclosure,
+efb-battery, emergency-battery-replacement, emergency-battery-replacement-alberton,
+faq, fitment, golf-cart-batteries(+), local(+statics), mobile-battery-fitment-alberton,
+products(+types/all/results), quote, recycle-battery, reviews, services, start-stop-battery,
+testing, visit, warranty, why-car-batteries-fail, admin*, studio*, login, test-map-hidden
+
+Dynamic:
+/[slug], /[slug]/[segment], /blog/[slug], /local/[area], /products/[slug],
+/products/brand/[brandName], /products/id/[id], /products/size/[code],
+/proof/[slug], /services/[service]/[area], /vehicles/[make], /vehicles/[make]/[model],
+/(main)/product/[productid] → redirect
+
+Sitemaps/robots/api routes as inventoried in §1–2.
+
+B) RAW NAP / PHONE / WHATSAPP / HOURS STRINGS (SOURCE OF TRUTH + VARIANTS)
+- "28 St Columb Rd"
+- "28 St Columb Rd, New Redruth, Alberton"
+- "28 St Columb Rd, New Redruth, Alberton, 1450"
+- "010 109 6211" / "0101096211" / "+27101096211"
+- "082 304 6926" / "27823046926"
+- "Mon–Fri: 08:00–17:00 | Sat: 08:00–12:00 | Sun: Closed"
+- "Mon - Fri: 8:00am - 5:00pm | Sat: 8:00am - 12:00pm | Sun: Closed"
+- "Mon–Fri 08:00–17:00 · Sat 08:00–12:00 · Phones from 07:30 weekdays"
+- "Phones answered from 07:30 weekdays. Shop floor opens 08:00."
+- Callout fee variant A: "Callout includes a travel fee…"
+- Callout fee variant B: "Within 10km… callout is free… R150 travel fee may apply"
+- Response variant A: "30 minutes" / "30 Mins"
+- Response variant B: "45–60 minutes" / "45-60 minutes" / "40-55 minutes" (Randhart)
+
+C) CTA / wa.me / tel PATTERNS
+- tel:0101096211 (primary)
+- https://wa.me/27823046926?text=Hi%20Alberton%20Battery%20Mart%2C%20I%20need%20a%20battery%20quote
+- /whatsapp → wa.me redirect
+- wa.me prefill "Battery Callout Request" on some service CTAs
+- Google Maps search/dir URLs from seo-constants
+- Sticky trackingIds: mobile-sticky-call|whatsapp|map
+- Header: header-call-top|whatsapp-top|directions-top
+
+D) TITLE/META INVENTORY (LIVE SAMPLE 2026-12-01)
+/ → Alberton Battery Mart | Car Batteries, Testing & Fitment
+/visit → Visit Alberton Battery Mart | 28 St Columb Rd
+/contact → Visit Alberton Battery Mart | 28 St Columb Rd Hours
+/services → Battery Testing & Fitment in Alberton | Drive-In Shop
+/testing → Free Battery, Starter & Alternator Test in Alberton | Alberton Battery Mart
+/fitment → Free Battery Fitment & Testing Service in Alberton
+/mobile-battery-fitment-alberton → Mobile Battery Fitment Alberton | On-Site Installation | Alberton Battery Mart
+/emergency-battery-replacement → Emergency Battery Replacement | We Come to You in 30 Mins | Alberton
+/agm-battery → AGM Battery Alberton | Start-Stop Fitment & BMS Coding | Alberton Battery Mart
+/local/meyersdal → Mobile Battery Replacement Meyersdal
+/local/new-redruth → Mobile Battery Replacement New Redruth
+/local/brackenhurst → Car Batteries in Brackenhurst | Alberton Battery Mart
+/619-car-battery → 619 Car Battery Alberton | In Stock | Free Fitment | Alberton Battery Mart
+/619-car-battery/meyersdal → 619 Car Battery Meyersdal | Mobile Fitment & Price | Alberton Battery Mart
+/vehicles/toyota/hilux-3-0-d4d → Toyota Hilux Battery Replacement (3.0 D-4D / 2.8 GD-6) | Alberton Battery Mart
+/faq → FAQ - Alberton Battery Mart | Free Testing & Fitment
+/warranty → Car Battery Warranty Alberton | Up to 36 Months | Alberton Battery Mart
+/blog → Battery Blog & Expert Guides | Alberton Battery Mart
+/reviews → Review Alberton Battery Mart | Google Review Link
+/products/id/101 → Buy Willard 619 (619) in Alberton | Alberton Battery Mart
+/test-map-hidden → (falls back to default title) canonical=home robots=index,follow
+
+E) SCHEMA DUMP SUMMARY
+Home: LocalBusiness+AutoPartsStore+AutoRepair, Organization, WebSite, WebPage, FAQPage
+Visit: + HowTo + FAQPage
+Mobile fitment: Service + FAQ + Breadcrumb
+Emergency: Service (30-min description)
+Local Meyersdal: duplicate LocalBusiness + FAQ
+619 hub: WebPage, LocalBusiness, FAQ, Breadcrumb, Product×N
+Root LocalBusiness includes openingHours, geo, sameAs, brands, areaServed GeoCircle 12km
+
+F) UNKNOWNS / NEEDS OWNER INPUT
+1) Exact callout fee policy (always fee vs free within 10km + R150)
+2) Real median response time by suburb; can 30-min ever be claimed?
+3) Saturday hours stability / after-hours policy
+4) GBP NAP/hours/phone identical to site?
+5) Review counts/rating for honest display
+6) Whether Eden Park / Mayberry / General Alberts / golf estates are truly served
+7) Relationship with Alberton Tyre Clinic / cross-traffic (use or don't)
+8) Are Power Plus / Eco Plus anchors still accurate vs live catalog?
+9) GTM container live triggers verification (form success, WA conversion)
+10) Competitor site structure (globalbatteries.co.za blocked 403 here)
+11) Photo assets available for parking/door/test bench
+12) Legal text for POPIA/privacy/terms
+
+================================================================================
+EVIDENCE NOTES
+- Codebase explored 2026-12-01 in Franksmittt/alberton_battery_mart
+- Live fetches against www.albertonbatterymart.co.za the same day
+- Competitor homepage fetch: HTTP 403 — no on-site scrape used
+- Rankings not invented; gaps are structural/logical vs known Global location advantage
+
+END OF DOSSIER
+================================================================================
