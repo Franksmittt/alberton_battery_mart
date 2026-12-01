@@ -59,9 +59,21 @@ export const WARRANTY_STANDARD_MONTHS = 12;
 export const NAMED_BRANDS = ["Willard", "Exide", "Enertec"] as const;
 export const SITE_TAGLINE = "Drive in. Tested. Fitted today.";
 export const HOME_PAGE_TITLE =
-  "Alberton Battery Mart | Car Batteries, Testing & Fitment";
+  "Car Batteries Alberton | Free Test & Same-Day Fitment | Alberton Battery Mart";
 export const HOME_PAGE_DESCRIPTION =
-  "Drive in to 28 St Columb Rd, New Redruth. Free Midtronics test, same-day fitment, Willard, Exide & Enertec in stock. Call 010 109 6211.";
+  "Drive in to 28 St Columb Rd, New Redruth (one turn off Voortrekker). Free 3-point Midtronics test, Willard, Exide & Enertec in stock, scrap-fitted pricing.";
+export const HOME_PAGE_H1 =
+  "Car Batteries in Alberton — Free Test & Same-Day Drive-In Fitment";
+
+/** Locked Option A callout policy — use sitewide; no free-within-10km variants. */
+export const CALLOUT_FEE_POLICY =
+  "Driving in to 28 St Columb Rd, New Redruth includes 100% free Midtronics testing and free battery fitment. If your vehicle cannot move and you require a mobile callout in Alberton, a standard callout travel fee applies (confirmed upfront on the phone before dispatch), while testing and fitment remain free with your battery purchase.";
+
+export const CALLOUT_FEE_POLICY_SHORT =
+  "Drive-in testing and fitment at 28 St Columb Rd are free. Mobile callouts include a standard travel fee (confirmed before dispatch); testing and fitment stay free with your battery purchase.";
+
+export const MOBILE_RESPONSE_SLA =
+  "typically 45–60 minutes depending on suburb and traffic";
 
 export const AD_PRICE_ANCHORS_LINE =
   "Power Plus from R1,150 | Eco Plus from R1,050";

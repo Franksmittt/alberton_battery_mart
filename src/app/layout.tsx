@@ -48,11 +48,11 @@ const ADS_CONVERSION_SEND_TOS = getInlineConversionSendTos();
 // --- SEO: Root Metadata with Open Graph & Twitter Cards ---
 export const metadata: Metadata = {
   title: {
-    default: "Alberton Battery Mart | Car Batteries, Testing & Fitment",
+    default: "Car Batteries Alberton | Free Test & Same-Day Fitment | Alberton Battery Mart",
     template: "%s",
   },
   description:
-    "Drive in to 28 St Columb Rd, New Redruth. Free Midtronics test, same-day fitment, Willard, Exide & Enertec in stock. Call 010 109 6211.",
+    "Drive in to 28 St Columb Rd, New Redruth (one turn off Voortrekker). Free 3-point Midtronics test, Willard, Exide & Enertec in stock, scrap-fitted pricing.",
   metadataBase: new URL(BASE_URL),
   icons: {
     icon: [
@@ -89,9 +89,9 @@ export const metadata: Metadata = {
     url: BASE_URL,
     siteName: "Alberton Battery Mart",
     title:
-      "Alberton Battery Mart | Car Batteries, Testing & Fitment",
+      "Car Batteries Alberton | Free Test & Same-Day Fitment | Alberton Battery Mart",
     description:
-      "Drive in to 28 St Columb Rd, New Redruth. Free Midtronics test, same-day fitment, Willard, Exide & Enertec in stock. Call 010 109 6211.",
+      "Drive in to 28 St Columb Rd, New Redruth (one turn off Voortrekker). Free 3-point Midtronics test, Willard, Exide & Enertec in stock, scrap-fitted pricing.",
     images: [
       {
         url: "/images/og-image.jpg",
@@ -104,9 +104,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Alberton Battery Mart | Car Batteries, Testing & Fitment",
+      "Car Batteries Alberton | Free Test & Same-Day Fitment | Alberton Battery Mart",
     description:
-      "Drive in to 28 St Columb Rd, New Redruth. Free Midtronics test and same-day fitment. Call 010 109 6211.",
+      "Drive in to 28 St Columb Rd, New Redruth (one turn off Voortrekker). Free Midtronics test and same-day fitment. Call 010 109 6211.",
     images: ["/images/og-image.jpg"],
   },
   robots: {

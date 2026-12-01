@@ -20,17 +20,17 @@ const FAQ = [
   {
     question: "Emergency battery replacement in Alberton?",
     answer:
-      "Yes. Call 010 109 6211 for urgent dispatch. We stock popular sizes including 619, 628, 646, 652, 668, and 658 for on-site replacement after free diagnostics.",
+      "If the car can move or take a jump, drive to 28 St Columb Rd, New Redruth for free Midtronics testing and same-day fitment. If it cannot move, call 010 109 6211 for mobile dispatch — typically 45–60 minutes depending on suburb and traffic. We stock popular sizes including 619, 628, 646, 652, 668, and 658.",
   },
   {
     question: "Roadside battery assistance near Alberton?",
     answer:
-      "Our mobile unit provides roadside battery testing and replacement across Alberton with faster local response than national roadside clubs for battery-specific call-outs.",
+      "Mobile callouts are the stranded backup. Drive-in at New Redruth is faster and avoids the callout travel fee when the vehicle can reach the shop. Testing and fitment remain free with your battery purchase either way.",
   },
   {
     question: "How much does emergency battery replacement cost?",
     answer:
-      "Price depends on battery size and brand. We confirm fitted pricing before dispatch. No surprise charges after the job is done.",
+      "Price depends on battery size and brand. Drive-in testing and fitment are free. Mobile callouts include a standard travel fee confirmed upfront before dispatch. Fitted battery pricing is confirmed before we start.",
   },
 ];
 
@@ -86,7 +86,9 @@ export default async function EmergencyAlbertonPage() {
             Emergency Battery Replacement in Alberton
           </h1>
           <p className="text-lg text-muted-foreground">
-            Dead battery? We dispatch with popular sizes in stock, test before we sell, and fit on-site across Alberton.
+            Dead battery? If the car can move, drive to 28 St Columb Rd for free testing and
+            same-day fitment. If you are stranded, we can dispatch with popular sizes in stock —
+            typically 45–60 minutes depending on suburb and traffic.
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <Button asChild size="xl" className="bg-red-600 hover:bg-red-700 text-white font-black">
@@ -94,6 +96,9 @@ export default async function EmergencyAlbertonPage() {
                 <Phone className="h-5 w-5" />
                 Call 010 109 6211
               </a>
+            </Button>
+            <Button asChild size="lg" variant="outline">
+              <Link href="/visit">Drive to 28 St Columb Rd</Link>
             </Button>
             <Button asChild size="lg" variant="outline">
               <Link href="/emergency-battery-replacement">General emergency page</Link>
@@ -105,7 +110,7 @@ export default async function EmergencyAlbertonPage() {
       <section className="container grid md:grid-cols-3 gap-6 max-w-5xl">
         {[
           { icon: Zap, title: "Popular sizes in stock", text: "619, 628, 646, 652, 668, 658 & more" },
-          { icon: Clock3, title: "Fast local response", text: "Alberton-based, not a national call centre" },
+          { icon: Clock3, title: "45–60 min callout", text: "When you cannot drive in; Alberton-based dispatch" },
           { icon: AlertCircle, title: "Test first", text: "Free diagnostics before replacement" },
         ].map((item) => (
           <div key={item.title} className="rounded-xl border border-border bg-card/50 p-6 space-y-2 text-center">

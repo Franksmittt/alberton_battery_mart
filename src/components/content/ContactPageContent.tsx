@@ -33,7 +33,7 @@ export default function ContactPageContent({ bucket }: ContactPageContentProps) 
         <div className="space-y-12">
           <section data-chunk-boundary="true">
             <AdLandingHero
-            title="Contact Alberton's Battery Experts"
+            title="Contact Alberton Battery Mart"
             subtitle="Drive in for a free battery test, same-day fitment, and expert advice at our New Redruth storefront."
             trackingPrefix="contact-hero"
             className="border-b-0"

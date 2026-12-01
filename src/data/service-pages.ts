@@ -507,7 +507,7 @@ const generatedHeroFreeTestingPages: ServicePageContent[] = HERO_SERVICE_AREAS.m
       {
         question: `Is battery testing really free in ${area.name}?`,
         answer:
-          "The diagnostic test is free. Mobile travel may depend on the callout details, and we confirm that before dispatch.",
+          "Drive-in Midtronics testing and fitment at 28 St Columb Rd are free. Mobile callouts include a standard travel fee confirmed before dispatch; testing and fitment remain free with your battery purchase.",
       },
       {
         question: "Can a bad alternator look like a bad battery?",
@@ -833,7 +833,7 @@ const RAW_SERVICES: ServicePageContent[] = [
       {
         question: "Is there a callout fee?",
         answer:
-          "Within 10km of New Redruth the callout is free with battery purchase. For outer Alberton suburbs a small R150 travel fee may apply—confirmed during booking.",
+          "Driving in to 28 St Columb Rd, New Redruth includes 100% free Midtronics testing and free battery fitment. If your vehicle cannot move and you require a mobile callout in Alberton, a standard callout travel fee applies (confirmed upfront on the phone before dispatch), while testing and fitment remain free with your battery purchase.",
       },
       {
         question: "Do you work after hours?",

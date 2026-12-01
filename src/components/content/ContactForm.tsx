@@ -130,6 +130,18 @@ const ContactForm = () => {
         <Send className="h-5 w-5 mr-2" />
         {isSubmitting ? "Sending..." : "Submit Inquiry"}
       </Button>
+
+      <p className="text-xs text-muted-foreground leading-relaxed">
+        By submitting, you agree we may use your details to respond to this enquiry. See our{" "}
+        <a href="/privacy" className="text-battery underline underline-offset-2">
+          Privacy Policy
+        </a>{" "}
+        and{" "}
+        <a href="/popia" className="text-battery underline underline-offset-2">
+          POPIA notice
+        </a>
+        .
+      </p>
     </form>
   );
 };

@@ -187,13 +187,13 @@ const Footer = () => {
               .
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
-              <Link href="#" className={footerLinkClass}>
+              <Link href="/privacy" className={footerLinkClass}>
                 Privacy
               </Link>
-              <Link href="#" className={footerLinkClass}>
+              <Link href="/terms" className={footerLinkClass}>
                 Terms
               </Link>
-              <Link href="#" className={footerLinkClass}>
+              <Link href="/popia" className={footerLinkClass}>
                 POPIA
               </Link>
             </div>

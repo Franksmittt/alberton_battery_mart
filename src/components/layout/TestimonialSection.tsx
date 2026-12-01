@@ -5,7 +5,7 @@ import { Quote, Star } from "lucide-react";
 // Mock testimonial data (will eventually come from a database or CMS)
 const testimonials = [
   {
-    quote: "Absolute life-saver! My battery died in Meyersdal and their mobile unit was there in under 30 minutes. Free fitment and alternator test on the spot. Highly recommend!",
+    quote: "Absolute life-saver! My battery died in Meyersdal and their mobile unit got to me the same morning. Free fitment and alternator test on the spot. Highly recommend!",
     author: "Chris R.",
     source: "Google Review",
     rating: 5,
