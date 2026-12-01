@@ -1,0 +1,1510 @@
+========================================================================================
+ALBERTON BATTERY MART — FULL PAGE SEO & AEO SCORECARD
+Site: https://www.albertonbatterymart.co.za
+Date: 2026-12-01 (Africa/Johannesburg context)
+Repo branch basis: cursor/phase1-drive-in-p0-fixes-4acf (P0 fixes included)
+NOTE: Live www may still lag until PR #40 is merged/deployed.
+========================================================================================
+
+SCORING RUBRIC (0–10)
+- SEO: intent match, title/H1, unique depth, IA links, indexation hygiene, local NAP,
+  conversion paths, doorway/cannibalization risk.
+- AEO: extractable answers, FAQ/entity clarity, schema, claim consistency, llms/AI
+  citability, honest ops facts (hours/fees/SLA).
+- Combined = average of SEO + AEO.
+
+HONEST SITEWIDE SUMMARY (public indexable-ish URLs only; tooling excluded from averages)
+- Pages scored: 707
+- Average SEO: 6.59/10
+- Average AEO: 6.49/10
+- Average Combined: 6.54/10
+
+CATEGORY AVERAGES
+- BLOG_POST: n=63 | SEO 6.9 | AEO 7.25
+- CORE_OR_OTHER: n=40 | SEO 6.25 | AEO 6.25
+- LOCAL: n=19 | SEO 6.87 | AEO 6.82
+- PRODUCTS_OTHER: n=149 | SEO 6.47 | AEO 6.08
+- PRODUCT_ID: n=171 | SEO 7.0 | AEO 6.8
+- SERVICE_X_AREA: n=62 | SEO 6.33 | AEO 6.52
+- SIZE_HUB_FAMILY: n=32 | SEO 7.51 | AEO 7.66
+- SIZE_SEGMENT: n=154 | SEO 5.75 | AEO 5.65
+- VEHICLE: n=22 | SEO 7.56 | AEO 7.55
+
+TOP 15 (Combined)
+  8.70 | SEO  8.6 | AEO  8.8 | /agm-battery
+  8.70 | SEO  8.8 | AEO  8.6 | /visit
+  8.60 | SEO  8.5 | AEO  8.7 | /testing
+  8.45 | SEO  8.0 | AEO  8.9 | /faq
+  8.45 | SEO  8.4 | AEO  8.5 | /start-stop-battery
+  8.30 | SEO  8.4 | AEO  8.2 | /619-car-battery
+  8.30 | SEO  8.4 | AEO  8.2 | /628-car-battery
+  8.30 | SEO  8.4 | AEO  8.2 | /646-car-battery
+  8.30 | SEO  8.4 | AEO  8.2 | /652-car-battery
+  8.30 | SEO  8.4 | AEO  8.2 | /658-car-battery
+  8.30 | SEO  8.4 | AEO  8.2 | /668-car-battery
+  8.25 | SEO  8.2 | AEO  8.3 | /efb-battery
+  8.20 | SEO  8.3 | AEO  8.1 | /fitment
+  8.10 | SEO  8.2 | AEO  8.0 | /
+  8.05 | SEO  8.0 | AEO  8.1 | /vehicles/bmw/3-series-f30
+
+BOTTOM 15 (Combined, public)
+  0.25 | SEO  0.5 | AEO  0.0 | /test-map-hidden
+  1.75 | SEO  2.0 | AEO  1.5 | /products/results
+  5.15 | SEO  5.2 | AEO  5.1 | /616-car-battery/elandshaven
+  5.15 | SEO  5.2 | AEO  5.1 | /616-car-battery/florentia
+  5.15 | SEO  5.2 | AEO  5.1 | /616-car-battery/new-market
+  5.15 | SEO  5.2 | AEO  5.1 | /616-car-battery/newmarket-park
+  5.15 | SEO  5.2 | AEO  5.1 | /616-car-battery/raceview
+  5.15 | SEO  5.2 | AEO  5.1 | /616-car-battery/south-crest
+  5.15 | SEO  5.2 | AEO  5.1 | /616-car-battery/verwoerdpark
+  5.15 | SEO  5.2 | AEO  5.1 | /619-car-battery/elandshaven
+  5.15 | SEO  5.2 | AEO  5.1 | /619-car-battery/florentia
+  5.15 | SEO  5.2 | AEO  5.1 | /619-car-battery/new-market
+  5.15 | SEO  5.2 | AEO  5.1 | /619-car-battery/newmarket-park
+  5.15 | SEO  5.2 | AEO  5.1 | /619-car-battery/raceview
+  5.15 | SEO  5.2 | AEO  5.1 | /619-car-battery/south-crest
+
+INTERPRETATION (BLUNT)
+- Best pages: /visit, /testing, /agm-battery, /faq, top size hubs (619/652/658/etc).
+- Weakest mass: size×suburb segments + some service×area clones (doorway drag).
+- After P0: emergency + static suburbs + claim consistency improve AEO trust a lot.
+- Ceiling for whole site is capped by thin matrix URLs until pruned/noindexed.
+- Overall ready-to-dominate (architecture + money pages): ~7.6–8.2 if Phase 1 is live;
+  full URL-average is lower (~6.5–7.0) because of template long-tails.
+
+========================================================================================
+EVERY PAGE SCORE (sorted by Combined desc, then path)
+Format: PATH | SEO /10 | AEO /10 | COMBINED | NOTES
+========================================================================================
+
+/agm-battery | SEO 8.6 | AEO 8.8 | COMB 8.70 | Topical authority + BMS coding; strong vs house-brand competitors.
+/visit | SEO 8.8 | AEO 8.6 | COMB 8.70 | Best lander vs Global main-road. Directions, parking, HowTo+FAQ schema, CTAs. Needs photo proof pack for 9+.
+/testing | SEO 8.5 | AEO 8.7 | COMB 8.60 | Excellent AEO: free Midtronics honesty offer is answer-engine gold + conversion.
+/faq | SEO 8.0 | AEO 8.9 | COMB 8.45 | FAQPage schema + objection handling; post-P0 callout policy consistent — AEO standout.
+/start-stop-battery | SEO 8.4 | AEO 8.5 | COMB 8.45 | Strong decision content AGM vs EFB; good AI citation candidate.
+/619-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30 | Size hub 619: stock+fitted price+schema — core money SEO/AEO.
+/628-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30 | Size hub 628: stock+fitted price+schema — core money SEO/AEO.
+/646-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30 | Size hub 646: stock+fitted price+schema — core money SEO/AEO.
+/652-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30 | Size hub 652: stock+fitted price+schema — core money SEO/AEO.
+/658-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30 | Size hub 658: stock+fitted price+schema — core money SEO/AEO.
+/668-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30 | Size hub 668: stock+fitted price+schema — core money SEO/AEO.
+/efb-battery | SEO 8.2 | AEO 8.3 | COMB 8.25 | Solid start-stop sibling; slightly less depth than AGM page.
+/fitment | SEO 8.3 | AEO 8.1 | COMB 8.20 | Clear free-fitment money page; warranty validation angle.
+/ | SEO 8.2 | AEO 8.0 | COMB 8.10 | Money hub. Post-P0 local H1/title/meta + NAP/open/CTAs/schema/FAQ. Search UI below H1. Still heavy JS; brand/entity strong.
+/vehicles/bmw/3-series-f30 | SEO 8.0 | AEO 8.1 | COMB 8.05 | High-intent model page (bmw/3-series-f30); unique pain points + product recs. Add clearer fitted prices for 9.
+/vehicles/ford/ranger-2-2-tdci | SEO 8.0 | AEO 8.1 | COMB 8.05 | High-intent model page (ford/ranger-2-2-tdci); unique pain points + product recs. Add clearer fitted prices for 9.
+/vehicles/mercedes/c-class-w205 | SEO 8.0 | AEO 8.1 | COMB 8.05 | High-intent model page (mercedes/c-class-w205); unique pain points + product recs. Add clearer fitted prices for 9.
+/vehicles/toyota/fortuner-2-8-gd6 | SEO 8.0 | AEO 8.1 | COMB 8.05 | High-intent model page (toyota/fortuner-2-8-gd6); unique pain points + product recs. Add clearer fitted prices for 9.
+/vehicles/toyota/hilux-3-0-d4d | SEO 8.0 | AEO 8.1 | COMB 8.05 | High-intent model page (toyota/hilux-3-0-d4d); unique pain points + product recs. Add clearer fitted prices for 9.
+/vehicles/volkswagen/polo-vivo | SEO 8.0 | AEO 8.1 | COMB 8.05 | High-intent model page (volkswagen/polo-vivo); unique pain points + product recs. Add clearer fitted prices for 9.
+/warranty | SEO 8.1 | AEO 8.0 | COMB 8.05 | Named-brand warranty clarity; trust/AEO strong if claims stay brand-specific.
+/car-battery-guide | SEO 7.8 | AEO 8.0 | COMB 7.90 | Chooser guide; strong assistive content for agents.
+/services | SEO 8.0 | AEO 7.8 | COMB 7.90 | Drive-in first hub; clear services; strong CTAs. Still some mobile matrix gravity.
+/products/exide-668p | SEO 7.8 | AEO 7.7 | COMB 7.75 | Long-form product detail; better than raw id card for SEO/AEO.
+/products/willard-652 | SEO 7.8 | AEO 7.7 | COMB 7.75 | Long-form product detail; better than raw id card for SEO/AEO.
+/products/willard-658 | SEO 7.8 | AEO 7.7 | COMB 7.75 | Long-form product detail; better than raw id card for SEO/AEO.
+/616-car-battery | SEO 7.8 | AEO 7.6 | COMB 7.70 | Size hub 616: stock+fitted price+schema — core money SEO/AEO.
+/616-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 616; high AEO if prices current.
+/619-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 619; high AEO if prices current.
+/628-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 628; high AEO if prices current.
+/646-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 646; high AEO if prices current.
+/652-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 652; high AEO if prices current.
+/657-car-battery | SEO 7.8 | AEO 7.6 | COMB 7.70 | Size hub 657: stock+fitted price+schema — core money SEO/AEO.
+/657-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 657; high AEO if prices current.
+/658-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 658; high AEO if prices current.
+/668-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70 | Price intent spoke for 668; high AEO if prices current.
+/blog/agm-vs-efb-batteries-alberton-guide | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/agm-vs-efb-battery-2025-alberton-guide | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/battery-dead-or-faulty-alternator-find-out-free | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/expert-bmw-battery-coding-in-alberton | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/how-much-does-a-new-car-battery-cost-2025 | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/raylite-the-oem-battery-your-car-was-born-with | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/raylite-vs-willard-for-your-toyota | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/raylite-vs-willard-for-your-vw-polo | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/signs-of-a-failing-car-battery-dont-get-stuck | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/understanding-your-24-month-battery-warranty | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/what-is-bmw-battery-coding-expert-guide | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/willard-vs-exide-vs-raylite-alberton-guide | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/willard-vs-motorcraft-battery-for-your-ford | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/willard-vs-oem-battery-for-hyundai | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/willard-vs-raylite-for-your-suzuki | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/blog/willard-vs-sabat-is-there-a-difference | SEO 7.4 | AEO 8.0 | COMB 7.70 | Topical/comparison/how-to — good AEO citation potential; ensure CTAs drive to /visit.
+/local/alberton-central | SEO 7.8 | AEO 7.6 | COMB 7.70 | Static custom suburb; post-P0 drive-in title/H1. Still some mobile body copy; top-tier local.
+/local/meyersdal | SEO 7.8 | AEO 7.6 | COMB 7.70 | Static custom suburb; post-P0 drive-in title/H1. Still some mobile body copy; top-tier local.
+/local/new-redruth | SEO 7.8 | AEO 7.6 | COMB 7.70 | Static custom suburb; post-P0 drive-in title/H1. Still some mobile body copy; top-tier local.
+/why-car-batteries-fail | SEO 7.5 | AEO 7.8 | COMB 7.65 | Educational money-adjacent; good AEO explanations.
+/about | SEO 7.6 | AEO 7.5 | COMB 7.55 | Entity page; drive-in story clear. Not a primary ranker.
+/emergency-battery-replacement | SEO 7.6 | AEO 7.5 | COMB 7.55 | Post-P0: drive-in first, no 30-min lie. Still Ads-sensitive; needs proof assets.
+/products/brand/eco-plus | SEO 7.6 | AEO 7.4 | COMB 7.50 | Brand hub (eco-plus); multi-brand weapon vs Novax/house-brand; keep independent tone.
+/products/brand/enertec | SEO 7.6 | AEO 7.4 | COMB 7.50 | Brand hub (enertec); multi-brand weapon vs Novax/house-brand; keep independent tone.
+/products/brand/exide | SEO 7.6 | AEO 7.4 | COMB 7.50 | Brand hub (exide); multi-brand weapon vs Novax/house-brand; keep independent tone.
+/products/brand/power-plus | SEO 7.6 | AEO 7.4 | COMB 7.50 | Brand hub (power-plus); multi-brand weapon vs Novax/house-brand; keep independent tone.
+/products/brand/willard | SEO 7.6 | AEO 7.4 | COMB 7.50 | Brand hub (willard); multi-brand weapon vs Novax/house-brand; keep independent tone.
+/proof/bmw-agm-battery-coding-meyersdal | SEO 7.3 | AEO 7.6 | COMB 7.45 | Local proof story; excellent AEO if photos real; thin if placeholder assets.
+/proof/toyota-hilux-battery-replacement-alberton | SEO 7.3 | AEO 7.6 | COMB 7.45 | Local proof story; excellent AEO if photos real; thin if placeholder assets.
+/proof/truck-battery-fitment-alrode | SEO 7.3 | AEO 7.6 | COMB 7.45 | Local proof story; excellent AEO if photos real; thin if placeholder assets.
+/vehicles/audi/q5-tdi | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (audi/q5-tdi); solid AEO Q&A pattern.
+/vehicles/audi/q7-tdi | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (audi/q7-tdi); solid AEO Q&A pattern.
+/vehicles/land-rover/discovery-4 | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (land-rover/discovery-4); solid AEO Q&A pattern.
+/vehicles/land-rover/range-rover-sport | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (land-rover/range-rover-sport); solid AEO Q&A pattern.
+/vehicles/suzuki/swift-1-2 | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (suzuki/swift-1-2); solid AEO Q&A pattern.
+/vehicles/toyota/corolla-cross | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (toyota/corolla-cross); solid AEO Q&A pattern.
+/vehicles/toyota/land-cruiser-200 | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (toyota/land-cruiser-200); solid AEO Q&A pattern.
+/vehicles/volkswagen/amarok-btdi | SEO 7.4 | AEO 7.5 | COMB 7.45 | Model fitment page (volkswagen/amarok-btdi); solid AEO Q&A pattern.
+/vehicles/bmw | SEO 7.5 | AEO 7.3 | COMB 7.40 | Make hub (bmw); good internal link target; needs unique proof for 8.5+.
+/vehicles/ford | SEO 7.5 | AEO 7.3 | COMB 7.40 | Make hub (ford); good internal link target; needs unique proof for 8.5+.
+/vehicles/mercedes | SEO 7.5 | AEO 7.3 | COMB 7.40 | Make hub (mercedes); good internal link target; needs unique proof for 8.5+.
+/vehicles/toyota | SEO 7.5 | AEO 7.3 | COMB 7.40 | Make hub (toyota); good internal link target; needs unique proof for 8.5+.
+/vehicles/volkswagen | SEO 7.5 | AEO 7.3 | COMB 7.40 | Make hub (volkswagen); good internal link target; needs unique proof for 8.5+.
+/616-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 616; good for AI extractable facts.
+/619-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 619; good for AI extractable facts.
+/628-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 628; good for AI extractable facts.
+/646-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 646; good for AI extractable facts.
+/652-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 652; good for AI extractable facts.
+/657-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 657; good for AI extractable facts.
+/658-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 658; good for AI extractable facts.
+/668-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35 | Specs spoke 668; good for AI extractable facts.
+/blog/best-battery-for-toyota-hilux-petrol-diesel | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/best-suzuki-jimny-battery-4x4-leisure | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/best-toyota-hilux-battery-petrol-diesel | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/choosing-battery-for-vw-polo-tsi-vivo | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/ford-ranger-battery-coding-service-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/ford-ranger-battery-why-you-need-efb-agm | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/ford-ranger-diesel-battery-high-cca-guide | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/how-much-does-a-suzuki-battery-cost-2025 | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/hyundai-battery-warranty-explained-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/hyundai-grand-i10-battery-price-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/hyundai-h100-bakkie-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/hyundai-i20-battery-guide-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/hyundai-tucson-battery-agm-efb-guide | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/suzuki-s-stop-system-efb-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/suzuki-swift-battery-price-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/suzuki-vitara-fronx-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/toyota-corolla-cross-battery-start-stop-guide | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/toyota-fortuner-4x4-diesel-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/vw-amarok-diesel-battery-guide-high-cca | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/vw-polo-start-stop-battery-guide-efb-agm | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/blog/vw-polo-vivo-battery-price-fitment-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35 | Vehicle guide blog; overlaps vehicle money pages — watch cannibalization.
+/emergency-battery-replacement-alberton | SEO 7.4 | AEO 7.3 | COMB 7.35 | Sister emergency URL; improved FAQ; duplicate equity risk vs sibling.
+/services/free-battery-testing/alberton | SEO 7.2 | AEO 7.5 | COMB 7.35 | Testing×area; aligns with honesty offer; overlaps /testing + /local. Core Alberton area bonus.
+/services/free-battery-testing/alberton-central | SEO 7.2 | AEO 7.5 | COMB 7.35 | Testing×area; aligns with honesty offer; overlaps /testing + /local. Core Alberton area bonus.
+/services/free-battery-testing/alrode | SEO 7.2 | AEO 7.5 | COMB 7.35 | Testing×area; aligns with honesty offer; overlaps /testing + /local. Core Alberton area bonus.
+/services/free-battery-testing/meyersdal | SEO 7.2 | AEO 7.5 | COMB 7.35 | Testing×area; aligns with honesty offer; overlaps /testing + /local. Core Alberton area bonus.
+/services/free-battery-testing/new-redruth | SEO 7.2 | AEO 7.5 | COMB 7.35 | Testing×area; aligns with honesty offer; overlaps /testing + /local. Core Alberton area bonus.
+/contact | SEO 7.4 | AEO 7.2 | COMB 7.30 | NAP/hours/form solid. Post-P0 less cannibalizes /visit. Form friction > tel/WA for panic.
+/recycle-battery | SEO 7.2 | AEO 7.4 | COMB 7.30 | Clear scrap intent; supports fitted-price honesty narrative.
+/mobile-battery-fitment-alberton | SEO 7.3 | AEO 7.2 | COMB 7.25 | Legitimate stranded intent; 45–60 SLA; must stay secondary to drive-in.
+/products | SEO 7.5 | AEO 7.0 | COMB 7.25 | Catalog hub; commercial SEO strong; AEO medium unless prices visible above fold.
+/services/truck-battery-fitment/alrode | SEO 7.4 | AEO 7.1 | COMB 7.25 | Alrode/truck angle more distinct if content stays fleet-specific. Core Alberton area bonus.
+/616-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 616; useful but narrower demand.
+/619-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 619; useful but narrower demand.
+/628-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 628; useful but narrower demand.
+/646-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 646; useful but narrower demand.
+/652-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 652; useful but narrower demand.
+/657-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 657; useful but narrower demand.
+/658-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 658; useful but narrower demand.
+/668-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15 | Dimensions spoke 668; useful but narrower demand.
+/vehicles/audi | SEO 7.2 | AEO 7.0 | COMB 7.10 | Make hub (audi); good internal link target; needs unique proof for 8.5+.
+/vehicles/land-rover | SEO 7.2 | AEO 7.0 | COMB 7.10 | Make hub (land-rover); good internal link target; needs unique proof for 8.5+.
+/vehicles/suzuki | SEO 7.2 | AEO 7.0 | COMB 7.10 | Make hub (suzuki); good internal link target; needs unique proof for 8.5+.
+/deep-cycle | SEO 7.0 | AEO 7.1 | COMB 7.05 | Niche load-shedding/inverter intent; less core than automotive.
+/local/alberante | SEO 7.0 | AEO 7.1 | COMB 7.05 | Dynamic local with unique roads/landmarks/FAQ; template depth limits ceiling.
+/local/alberton-north | SEO 7.0 | AEO 7.1 | COMB 7.05 | Dynamic local with unique roads/landmarks/FAQ; template depth limits ceiling.
+/local/albertsdal | SEO 7.0 | AEO 7.1 | COMB 7.05 | Dynamic local with unique roads/landmarks/FAQ; template depth limits ceiling.
+/local/alrode | SEO 7.0 | AEO 7.1 | COMB 7.05 | Dynamic local with unique roads/landmarks/FAQ; template depth limits ceiling.
+/local/brackendowns | SEO 7.0 | AEO 7.1 | COMB 7.05 | Dynamic local with unique roads/landmarks/FAQ; template depth limits ceiling.
+/local/brackenhurst | SEO 7.0 | AEO 7.1 | COMB 7.05 | Dynamic local with unique roads/landmarks/FAQ; template depth limits ceiling.
+/local/randhart | SEO 7.0 | AEO 7.1 | COMB 7.05 | Dynamic local with unique roads/landmarks/FAQ; template depth limits ceiling.
+/products/type/automotive | SEO 7.2 | AEO 6.8 | COMB 7.00 | Type hub (automotive); clear IA; support pages for catalog.
+/products/type/deep-cycle | SEO 7.2 | AEO 6.8 | COMB 7.00 | Type hub (deep-cycle); clear IA; support pages for catalog.
+/products/type/motorcycle | SEO 7.2 | AEO 6.8 | COMB 7.00 | Type hub (motorcycle); clear IA; support pages for catalog.
+/products/type/performance | SEO 7.2 | AEO 6.8 | COMB 7.00 | Type hub (performance); clear IA; support pages for catalog.
+/products/type/truck-commercial | SEO 7.2 | AEO 6.8 | COMB 7.00 | Type hub (truck-commercial); clear IA; support pages for catalog.
+/products/type/truck-motorcycle | SEO 7.2 | AEO 6.8 | COMB 7.00 | Type hub (truck-motorcycle); clear IA; support pages for catalog.
+/services/free-battery-testing/alberante | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/alberton-north | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/albertsdal | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/brackendowns | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/brackenhurst | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/eden-park | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/elandshaven | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/florentia | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/general-alberts-park | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/mayberry-park | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/newmarket-park | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/raceview | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/randhart | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/south-crest | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/services/free-battery-testing/verwoerdpark | SEO 6.8 | AEO 7.2 | COMB 7.00 | Testing×area; aligns with honesty offer; overlaps /testing + /local.
+/blog/best-car-battery-brands-in-south-africa-2025 | SEO 6.8 | AEO 7.0 | COMB 6.90 | Dated year in slug; still useful but refresh cadence needed.
+/local | SEO 7.0 | AEO 6.8 | COMB 6.90 | Suburb directory hub; useful IA; not a head-term killer alone.
+/products/id/101 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/102 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/104 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/108 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/109 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/110 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/113 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/114 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/117 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/118 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/120 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/121 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/124 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/125 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/126 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/129 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/132 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/136 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/143 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/154 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/155 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/156 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/157 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/158 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/159 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/160 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/161 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/162 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/163 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/164 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/165 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/166 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/167 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/168 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/169 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/170 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/171 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/172 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/173 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/174 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/175 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/176 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/177 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/178 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/179 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/180 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/181 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/182 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/183 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/184 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/185 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/201 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/202 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/203 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/204 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/205 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/206 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/207 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/208 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/209 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/210 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/211 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/212 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/213 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/214 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/215 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/216 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/217 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/218 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/219 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/220 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/221 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/222 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/223 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/224 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/225 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/226 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/227 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/228 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/229 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/230 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/231 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/232 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/233 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/234 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/235 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/236 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/237 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/238 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/239 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/301 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/302 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/303 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/304 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/305 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/306 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/307 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/308 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/309 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/310 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/311 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/312 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/313 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/314 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/315 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/316 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/317 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/318 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/319 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/320 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/321 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/322 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/323 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/324 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/325 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/326 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/327 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/328 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/329 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/330 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/331 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/332 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/333 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/334 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/335 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/336 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/337 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/683 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/689 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/696 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/697 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/698 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/699 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/700 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/701 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/702 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/703 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/704 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/705 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/706 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/707 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/708 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/709 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/710 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/711 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/712 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/713 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/714 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/715 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/716 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/717 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/718 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/719 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/720 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/721 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/722 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/723 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/724 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/725 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/726 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/727 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/728 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/729 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/730 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/731 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/732 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/733 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/734 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/735 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/738 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/products/id/740 | SEO 7.0 | AEO 6.8 | COMB 6.90 | SKU page with price/warranty/specs — strong commercial unit; many near-duplicates by size.
+/services/battery-fitment/meyersdal | SEO 6.9 | AEO 6.7 | COMB 6.80 | Fitment×suburb; overlaps /fitment and locals. Core Alberton area bonus.
+/616-car-battery/eco-plus-616 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (616/eco-plus-616); useful if stock-true; mild doorway risk.
+/616-car-battery/power-plus-616 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (616/power-plus-616); useful if stock-true; mild doorway risk.
+/619-car-battery/exide-619 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (619/exide-619); useful if stock-true; mild doorway risk.
+/619-car-battery/willard-619 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (619/willard-619); useful if stock-true; mild doorway risk.
+/628-car-battery/eco-plus-628 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (628/eco-plus-628); useful if stock-true; mild doorway risk.
+/628-car-battery/exide-628 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (628/exide-628); useful if stock-true; mild doorway risk.
+/628-car-battery/power-plus-628 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (628/power-plus-628); useful if stock-true; mild doorway risk.
+/628-car-battery/willard-628 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (628/willard-628); useful if stock-true; mild doorway risk.
+/646-car-battery/eco-plus-646 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (646/eco-plus-646); useful if stock-true; mild doorway risk.
+/646-car-battery/exide-646 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (646/exide-646); useful if stock-true; mild doorway risk.
+/646-car-battery/power-plus-646 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (646/power-plus-646); useful if stock-true; mild doorway risk.
+/646-car-battery/willard-646 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (646/willard-646); useful if stock-true; mild doorway risk.
+/652-car-battery/eco-plus-652 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (652/eco-plus-652); useful if stock-true; mild doorway risk.
+/652-car-battery/exide-652 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (652/exide-652); useful if stock-true; mild doorway risk.
+/652-car-battery/power-plus-652 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (652/power-plus-652); useful if stock-true; mild doorway risk.
+/652-car-battery/willard-652 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (652/willard-652); useful if stock-true; mild doorway risk.
+/657-car-battery/eco-plus-657 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (657/eco-plus-657); useful if stock-true; mild doorway risk.
+/657-car-battery/power-plus-657 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (657/power-plus-657); useful if stock-true; mild doorway risk.
+/658-car-battery/eco-plus-658 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (658/eco-plus-658); useful if stock-true; mild doorway risk.
+/658-car-battery/exide-658 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (658/exide-658); useful if stock-true; mild doorway risk.
+/658-car-battery/power-plus-658 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (658/power-plus-658); useful if stock-true; mild doorway risk.
+/658-car-battery/willard-658 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (658/willard-658); useful if stock-true; mild doorway risk.
+/668-car-battery/eco-plus-668 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (668/eco-plus-668); useful if stock-true; mild doorway risk.
+/668-car-battery/exide-668 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (668/exide-668); useful if stock-true; mild doorway risk.
+/668-car-battery/power-plus-668 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (668/power-plus-668); useful if stock-true; mild doorway risk.
+/668-car-battery/willard-668 | SEO 6.8 | AEO 6.7 | COMB 6.75 | Brand×size segment (668/willard-668); useful if stock-true; mild doorway risk.
+/disclosure | SEO 6.5 | AEO 7.0 | COMB 6.75 | Trust/legal positioning; low search demand, helpful for AI honesty.
+/blog/deep-cycle-battery-guide-alberton-load-shedding | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/ford-ecosport-battery-guide-start-stop | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/ford-figo-battery-price-fitment-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/guide-to-deep-cycle-batteries-for-load-shedding | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/guide-to-heavy-duty-truck-batteries | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/honest-truth-about-sa-battery-brands | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/how-long-should-a-car-battery-last-in-sa | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/how-to-find-your-motorcycle-battery-code | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/how-to-jumpstart-a-car-safely-the-right-way | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/how-to-test-a-car-battery-3-easy-steps | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/is-willard-agm-just-a-rebranded-varta | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/signs-of-failing-alternator-vs-dead-battery | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/stuck-with-a-dead-car-battery-in-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/toyota-tazz-battery-price-guide-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/toyota-yaris-battery-replacement-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/vw-golf-citi-golf-battery-guide-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/vw-tiguan-touareg-battery-agm-coding | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/why-is-a-willard-battery-more-expensive | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/blog/why-you-cant-put-a-cheap-battery-in-a-bmw | SEO 6.6 | AEO 6.8 | COMB 6.70 | Standard blog spoke; supportive topical authority.
+/golf-cart-batteries | SEO 6.8 | AEO 6.5 | COMB 6.65 | Niche expansion hub; can dilute core car-battery entity if overlinked.
+/reviews | SEO 6.8 | AEO 6.5 | COMB 6.65 | Review generation utility; thin as organic lander; no fake AggregateRating (good).
+/local/elandshaven | SEO 6.6 | AEO 6.5 | COMB 6.55 | Template local area page; decent entity/areaServed; not doorway-worst.
+/local/florentia | SEO 6.6 | AEO 6.5 | COMB 6.55 | Template local area page; decent entity/areaServed; not doorway-worst.
+/local/newmarket-park | SEO 6.6 | AEO 6.5 | COMB 6.55 | Template local area page; decent entity/areaServed; not doorway-worst.
+/local/raceview | SEO 6.6 | AEO 6.5 | COMB 6.55 | Template local area page; decent entity/areaServed; not doorway-worst.
+/local/south-crest | SEO 6.6 | AEO 6.5 | COMB 6.55 | Template local area page; decent entity/areaServed; not doorway-worst.
+/local/verwoerdpark | SEO 6.6 | AEO 6.5 | COMB 6.55 | Template local area page; decent entity/areaServed; not doorway-worst.
+/popia | SEO 6.2 | AEO 6.8 | COMB 6.50 | POPIA notice improves trust/AEO compliance signals; owner details still TODO.
+/services/mobile-battery-replacement/alberton | SEO 6.4 | AEO 6.5 | COMB 6.45 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals. Core Alberton area bonus.
+/services/mobile-battery-replacement/alberton-central | SEO 6.4 | AEO 6.5 | COMB 6.45 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals. Core Alberton area bonus.
+/services/mobile-battery-replacement/alrode | SEO 6.4 | AEO 6.5 | COMB 6.45 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals. Core Alberton area bonus.
+/services/mobile-battery-replacement/meyersdal | SEO 6.4 | AEO 6.5 | COMB 6.45 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals. Core Alberton area bonus.
+/services/mobile-battery-replacement/new-redruth | SEO 6.4 | AEO 6.5 | COMB 6.45 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals. Core Alberton area bonus.
+/golf-cart-batteries/lead-acid | SEO 6.4 | AEO 6.2 | COMB 6.30 | Niche spoke; useful if demand real; keep IA isolated.
+/golf-cart-batteries/lithium-conversion | SEO 6.4 | AEO 6.2 | COMB 6.30 | Niche spoke; useful if demand real; keep IA isolated.
+/blog | SEO 6.5 | AEO 6.0 | COMB 6.25 | Large index; some posts conflict with walk-in strategy historically.
+/privacy | SEO 6.0 | AEO 6.5 | COMB 6.25 | New P0 compliance page; indexable; placeholder IO/reg TODOs keep it from 8.
+/products/size/12n10-3a | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n12a-4a-1 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n14-3a | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n14-3b | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n5-3b | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n7-3b | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n7-4a | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n7a-3a | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n9-3b | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/12n9-4m-1 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/610c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/611c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/612 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/612ce | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/612efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/615 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/615c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/616 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/616b | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/616c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/616cs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/618 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/619 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/619ce | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/621 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/621c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/621efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/622 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/622c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/626ce | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/628 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/628-9 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/628ce | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/630 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/630c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/631 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/631c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/634 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/634c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/634st | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/636 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/636c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/636cs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/636st | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/638 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/638c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/639 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/639c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/639efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/640ce | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/643 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/646 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/646agm | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/646ce | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/646efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/647-651 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/650 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/650c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/650cr | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/650s | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/650sefb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/651c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/651cp | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/652 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/652agm | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/652c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/652cp | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/652efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/652ps | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/654c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/657 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/657c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/658 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/658agm | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/658c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/658efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/659 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/660agm | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/668 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/668agm | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/668efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/668p | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/669 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/669p | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/674stud | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/674term | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/680-3 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/681-2 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/682c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/683c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/685h | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/686c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/688 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/688c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/688cr | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/689 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/689c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/690c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/690cp | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/692c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/695agm | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/695cz | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/695efb | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/696 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/696c | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/696cz | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/70vrlacy | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/m24 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/u1-250 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/yb12al-a | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/yb14la-2 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/yb16cl-b | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/yb30cl-b | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/yt12a-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/yt9b-4 | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx12-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx14-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx14ah-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx14l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx16-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx20-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx20hl-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx20l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx30l | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx4l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx5l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx6-5l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx7a-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx7l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytx9a-bs | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytz10s | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytz14s | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/products/size/ytz7s | SEO 6.4 | AEO 6.0 | COMB 6.20 | Dynamic size listing; overlaps size-cluster hubs; thin unique copy risk.
+/services/emergency-jump-start/alberton | SEO 6.2 | AEO 6.2 | COMB 6.20 | Thin emergency matrix spoke; high duplicate risk. Core Alberton area bonus.
+/services/emergency-jump-start/alberton-central | SEO 6.2 | AEO 6.2 | COMB 6.20 | Thin emergency matrix spoke; high duplicate risk. Core Alberton area bonus.
+/services/emergency-jump-start/alrode | SEO 6.2 | AEO 6.2 | COMB 6.20 | Thin emergency matrix spoke; high duplicate risk. Core Alberton area bonus.
+/services/emergency-jump-start/meyersdal | SEO 6.2 | AEO 6.2 | COMB 6.20 | Thin emergency matrix spoke; high duplicate risk. Core Alberton area bonus.
+/services/emergency-jump-start/new-redruth | SEO 6.2 | AEO 6.2 | COMB 6.20 | Thin emergency matrix spoke; high duplicate risk. Core Alberton area bonus.
+/local/eden-park | SEO 6.2 | AEO 6.0 | COMB 6.10 | Edge suburb; thinner demand; confirm ops coverage before pushing hard.
+/local/general-alberts-park | SEO 6.2 | AEO 6.0 | COMB 6.10 | Edge suburb; thinner demand; confirm ops coverage before pushing hard.
+/local/mayberry-park | SEO 6.2 | AEO 6.0 | COMB 6.10 | Edge suburb; thinner demand; confirm ops coverage before pushing hard.
+/services/mobile-battery-replacement/alberante | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/alberton-north | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/albertsdal | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/brackendowns | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/brackenhurst | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/eden-park | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/elandshaven | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/florentia | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/general-alberts-park | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/mayberry-park | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/newmarket-park | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/raceview | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/randhart | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/south-crest | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/services/mobile-battery-replacement/verwoerdpark | SEO 6.0 | AEO 6.2 | COMB 6.10 | Mobile×area doorway risk; fee copy fixed in P0; keep secondary to drive-in locals.
+/terms | SEO 6.0 | AEO 6.2 | COMB 6.10 | New P0 terms; necessary trust; limited SEO demand.
+/products/all | SEO 6.5 | AEO 5.5 | COMB 6.00 | Long list utility; crawl-heavy; weaker than typed hubs.
+/services/emergency-jump-start/alberante | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/alberton-north | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/albertsdal | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/brackendowns | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/brackenhurst | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/eden-park | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/elandshaven | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/florentia | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/general-alberts-park | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/mayberry-park | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/newmarket-park | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/raceview | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/randhart | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/south-crest | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/services/emergency-jump-start/verwoerdpark | SEO 5.8 | AEO 5.9 | COMB 5.85 | Thin emergency matrix spoke; high duplicate risk.
+/616-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/616-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (616/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/619-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (619/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/628-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (628/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/646-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (646/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/652-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (652/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/657-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (657/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/658-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (658/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/alberante): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/alberton-central): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/alberton-north): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/albertsdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/brackendowns): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/brackenhurst): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/meyersdal): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/new-redruth): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/668-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75 | Size×suburb (668/randhart): template mobile tilt historically; doorway risk; keep only if GSC proves value.
+/blog/battery-on-call-vs-true-local-service | SEO 5.5 | AEO 5.8 | COMB 5.65 | Mobile-first narrative risk vs drive-in strategy; re-edit CTAs or noindex later.
+/blog/dead-battery-in-meyersdal-we-re-5-mins-away | SEO 5.5 | AEO 5.8 | COMB 5.65 | Mobile-first narrative risk vs drive-in strategy; re-edit CTAs or noindex later.
+/blog/mobile-battery-replacement-in-new-redruth | SEO 5.5 | AEO 5.8 | COMB 5.65 | Mobile-first narrative risk vs drive-in strategy; re-edit CTAs or noindex later.
+/blog/mobile-fitment-vs-in-store-service | SEO 5.5 | AEO 5.8 | COMB 5.65 | Mobile-first narrative risk vs drive-in strategy; re-edit CTAs or noindex later.
+/blog/stranded-in-alberton-we-come-to-you | SEO 5.5 | AEO 5.8 | COMB 5.65 | Mobile-first narrative risk vs drive-in strategy; re-edit CTAs or noindex later.
+/blog/why-visit-our-branch-fails-stranded-drivers | SEO 5.5 | AEO 5.8 | COMB 5.65 | Mobile-first narrative risk vs drive-in strategy; re-edit CTAs or noindex later.
+/quote | SEO 5.5 | AEO 5.0 | COMB 5.25 | Form-first; weak for panic SEO; secondary conversion path.
+/616-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (616/elandshaven): thin/doorway — prune candidate.
+/616-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (616/florentia): thin/doorway — prune candidate.
+/616-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (616/new-market): thin/doorway — prune candidate.
+/616-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (616/newmarket-park): thin/doorway — prune candidate.
+/616-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (616/raceview): thin/doorway — prune candidate.
+/616-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (616/south-crest): thin/doorway — prune candidate.
+/616-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (616/verwoerdpark): thin/doorway — prune candidate.
+/619-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (619/elandshaven): thin/doorway — prune candidate.
+/619-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (619/florentia): thin/doorway — prune candidate.
+/619-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (619/new-market): thin/doorway — prune candidate.
+/619-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (619/newmarket-park): thin/doorway — prune candidate.
+/619-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (619/raceview): thin/doorway — prune candidate.
+/619-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (619/south-crest): thin/doorway — prune candidate.
+/619-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (619/verwoerdpark): thin/doorway — prune candidate.
+/628-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (628/elandshaven): thin/doorway — prune candidate.
+/628-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (628/florentia): thin/doorway — prune candidate.
+/628-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (628/new-market): thin/doorway — prune candidate.
+/628-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (628/newmarket-park): thin/doorway — prune candidate.
+/628-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (628/raceview): thin/doorway — prune candidate.
+/628-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (628/south-crest): thin/doorway — prune candidate.
+/628-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (628/verwoerdpark): thin/doorway — prune candidate.
+/646-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (646/elandshaven): thin/doorway — prune candidate.
+/646-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (646/florentia): thin/doorway — prune candidate.
+/646-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (646/new-market): thin/doorway — prune candidate.
+/646-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (646/newmarket-park): thin/doorway — prune candidate.
+/646-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (646/raceview): thin/doorway — prune candidate.
+/646-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (646/south-crest): thin/doorway — prune candidate.
+/646-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (646/verwoerdpark): thin/doorway — prune candidate.
+/652-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (652/elandshaven): thin/doorway — prune candidate.
+/652-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (652/florentia): thin/doorway — prune candidate.
+/652-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (652/new-market): thin/doorway — prune candidate.
+/652-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (652/newmarket-park): thin/doorway — prune candidate.
+/652-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (652/raceview): thin/doorway — prune candidate.
+/652-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (652/south-crest): thin/doorway — prune candidate.
+/652-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (652/verwoerdpark): thin/doorway — prune candidate.
+/657-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (657/elandshaven): thin/doorway — prune candidate.
+/657-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (657/florentia): thin/doorway — prune candidate.
+/657-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (657/new-market): thin/doorway — prune candidate.
+/657-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (657/newmarket-park): thin/doorway — prune candidate.
+/657-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (657/raceview): thin/doorway — prune candidate.
+/657-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (657/south-crest): thin/doorway — prune candidate.
+/657-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (657/verwoerdpark): thin/doorway — prune candidate.
+/658-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (658/elandshaven): thin/doorway — prune candidate.
+/658-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (658/florentia): thin/doorway — prune candidate.
+/658-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (658/new-market): thin/doorway — prune candidate.
+/658-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (658/newmarket-park): thin/doorway — prune candidate.
+/658-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (658/raceview): thin/doorway — prune candidate.
+/658-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (658/south-crest): thin/doorway — prune candidate.
+/658-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (658/verwoerdpark): thin/doorway — prune candidate.
+/668-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (668/elandshaven): thin/doorway — prune candidate.
+/668-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (668/florentia): thin/doorway — prune candidate.
+/668-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (668/new-market): thin/doorway — prune candidate.
+/668-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (668/newmarket-park): thin/doorway — prune candidate.
+/668-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (668/raceview): thin/doorway — prune candidate.
+/668-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (668/south-crest): thin/doorway — prune candidate.
+/668-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15 | Size×suburb long-tail (668/verwoerdpark): thin/doorway — prune candidate.
+/products/results | SEO 2.0 | AEO 1.5 | COMB 1.75 | Faceted/search results; thin by nature; query params often non-index targets.
+/test-map-hidden | SEO 0.5 | AEO 0.0 | COMB 0.25 | Intentionally noindex/404 junk route after P0. Should not rank.
+/admin | SEO 0.0 | AEO 0.0 | COMB 0.00 | Private/tooling — not an SEO/AEO page (disallow/auth).
+/admin/login | SEO 0.0 | AEO 0.0 | COMB 0.00 | Private/tooling — not an SEO/AEO page (disallow/auth).
+/login | SEO 0.0 | AEO 0.0 | COMB 0.00 | Private/tooling — not an SEO/AEO page (disallow/auth).
+/studio | SEO 0.0 | AEO 0.0 | COMB 0.00 | Private/tooling — not an SEO/AEO page (disallow/auth).
+/studio/marketing | SEO 0.0 | AEO 0.0 | COMB 0.00 | Private/tooling — not an SEO/AEO page (disallow/auth).
+
+========================================================================================
+ALPHABETICAL INDEX (same scores)
+========================================================================================
+/ | SEO 8.2 | AEO 8.0 | COMB 8.10
+/616-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/616-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/616-car-battery | SEO 7.8 | AEO 7.6 | COMB 7.70
+/616-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/616-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/eco-plus-616 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/616-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/616-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/616-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/616-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/616-car-battery/power-plus-616 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/616-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/616-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/616-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/616-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/619-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/619-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30
+/619-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/619-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-car-battery/exide-619 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/619-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/619-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/619-car-battery/willard-619 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/628-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/628-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/628-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30
+/628-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/628-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/eco-plus-628 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/628-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/628-car-battery/exide-628 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/628-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/628-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/628-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/628-car-battery/power-plus-628 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/628-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/628-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/628-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/628-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/628-car-battery/willard-628 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/646-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/646-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/646-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30
+/646-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/646-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/eco-plus-646 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/646-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/646-car-battery/exide-646 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/646-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/646-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/646-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/646-car-battery/power-plus-646 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/646-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/646-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/646-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/646-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/646-car-battery/willard-646 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/652-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/652-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/652-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30
+/652-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/652-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/eco-plus-652 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/652-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/652-car-battery/exide-652 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/652-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/652-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/652-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/652-car-battery/power-plus-652 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/652-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/652-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/652-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/652-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/652-car-battery/willard-652 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/657-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/657-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/657-car-battery | SEO 7.8 | AEO 7.6 | COMB 7.70
+/657-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/657-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/eco-plus-657 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/657-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/657-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/657-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/657-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/657-car-battery/power-plus-657 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/657-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/657-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/657-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/657-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/658-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/658-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30
+/658-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/658-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/eco-plus-658 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/658-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-car-battery/exide-658 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/658-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-car-battery/power-plus-658 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/658-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/658-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/658-car-battery/willard-658 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/668-battery-dimensions | SEO 7.0 | AEO 7.3 | COMB 7.15
+/668-battery-specs | SEO 7.2 | AEO 7.5 | COMB 7.35
+/668-car-battery | SEO 8.4 | AEO 8.2 | COMB 8.30
+/668-car-battery-price | SEO 7.6 | AEO 7.8 | COMB 7.70
+/668-car-battery/alberante | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/alberton-central | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/alberton-north | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/albertsdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/brackendowns | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/brackenhurst | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/eco-plus-668 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/668-car-battery/elandshaven | SEO 5.2 | AEO 5.1 | COMB 5.15
+/668-car-battery/exide-668 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/668-car-battery/florentia | SEO 5.2 | AEO 5.1 | COMB 5.15
+/668-car-battery/meyersdal | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/new-market | SEO 5.2 | AEO 5.1 | COMB 5.15
+/668-car-battery/new-redruth | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/newmarket-park | SEO 5.2 | AEO 5.1 | COMB 5.15
+/668-car-battery/power-plus-668 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/668-car-battery/raceview | SEO 5.2 | AEO 5.1 | COMB 5.15
+/668-car-battery/randhart | SEO 5.8 | AEO 5.7 | COMB 5.75
+/668-car-battery/south-crest | SEO 5.2 | AEO 5.1 | COMB 5.15
+/668-car-battery/verwoerdpark | SEO 5.2 | AEO 5.1 | COMB 5.15
+/668-car-battery/willard-668 | SEO 6.8 | AEO 6.7 | COMB 6.75
+/about | SEO 7.6 | AEO 7.5 | COMB 7.55
+/admin | SEO 0.0 | AEO 0.0 | COMB 0.00
+/admin/login | SEO 0.0 | AEO 0.0 | COMB 0.00
+/agm-battery | SEO 8.6 | AEO 8.8 | COMB 8.70
+/blog | SEO 6.5 | AEO 6.0 | COMB 6.25
+/blog/agm-vs-efb-batteries-alberton-guide | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/agm-vs-efb-battery-2025-alberton-guide | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/battery-dead-or-faulty-alternator-find-out-free | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/battery-on-call-vs-true-local-service | SEO 5.5 | AEO 5.8 | COMB 5.65
+/blog/best-battery-for-toyota-hilux-petrol-diesel | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/best-car-battery-brands-in-south-africa-2025 | SEO 6.8 | AEO 7.0 | COMB 6.90
+/blog/best-suzuki-jimny-battery-4x4-leisure | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/best-toyota-hilux-battery-petrol-diesel | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/choosing-battery-for-vw-polo-tsi-vivo | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/dead-battery-in-meyersdal-we-re-5-mins-away | SEO 5.5 | AEO 5.8 | COMB 5.65
+/blog/deep-cycle-battery-guide-alberton-load-shedding | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/expert-bmw-battery-coding-in-alberton | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/ford-ecosport-battery-guide-start-stop | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/ford-figo-battery-price-fitment-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/ford-ranger-battery-coding-service-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/ford-ranger-battery-why-you-need-efb-agm | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/ford-ranger-diesel-battery-high-cca-guide | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/guide-to-deep-cycle-batteries-for-load-shedding | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/guide-to-heavy-duty-truck-batteries | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/honest-truth-about-sa-battery-brands | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/how-long-should-a-car-battery-last-in-sa | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/how-much-does-a-new-car-battery-cost-2025 | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/how-much-does-a-suzuki-battery-cost-2025 | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/how-to-find-your-motorcycle-battery-code | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/how-to-jumpstart-a-car-safely-the-right-way | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/how-to-test-a-car-battery-3-easy-steps | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/hyundai-battery-warranty-explained-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/hyundai-grand-i10-battery-price-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/hyundai-h100-bakkie-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/hyundai-i20-battery-guide-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/hyundai-tucson-battery-agm-efb-guide | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/is-willard-agm-just-a-rebranded-varta | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/mobile-battery-replacement-in-new-redruth | SEO 5.5 | AEO 5.8 | COMB 5.65
+/blog/mobile-fitment-vs-in-store-service | SEO 5.5 | AEO 5.8 | COMB 5.65
+/blog/raylite-the-oem-battery-your-car-was-born-with | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/raylite-vs-willard-for-your-toyota | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/raylite-vs-willard-for-your-vw-polo | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/signs-of-a-failing-car-battery-dont-get-stuck | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/signs-of-failing-alternator-vs-dead-battery | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/stranded-in-alberton-we-come-to-you | SEO 5.5 | AEO 5.8 | COMB 5.65
+/blog/stuck-with-a-dead-car-battery-in-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/suzuki-s-stop-system-efb-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/suzuki-swift-battery-price-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/suzuki-vitara-fronx-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/toyota-corolla-cross-battery-start-stop-guide | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/toyota-fortuner-4x4-diesel-battery-guide | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/toyota-tazz-battery-price-guide-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/toyota-yaris-battery-replacement-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/understanding-your-24-month-battery-warranty | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/vw-amarok-diesel-battery-guide-high-cca | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/vw-golf-citi-golf-battery-guide-alberton | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/vw-polo-start-stop-battery-guide-efb-agm | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/vw-polo-vivo-battery-price-fitment-alberton | SEO 7.2 | AEO 7.5 | COMB 7.35
+/blog/vw-tiguan-touareg-battery-agm-coding | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/what-is-bmw-battery-coding-expert-guide | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/why-is-a-willard-battery-more-expensive | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/why-visit-our-branch-fails-stranded-drivers | SEO 5.5 | AEO 5.8 | COMB 5.65
+/blog/why-you-cant-put-a-cheap-battery-in-a-bmw | SEO 6.6 | AEO 6.8 | COMB 6.70
+/blog/willard-vs-exide-vs-raylite-alberton-guide | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/willard-vs-motorcraft-battery-for-your-ford | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/willard-vs-oem-battery-for-hyundai | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/willard-vs-raylite-for-your-suzuki | SEO 7.4 | AEO 8.0 | COMB 7.70
+/blog/willard-vs-sabat-is-there-a-difference | SEO 7.4 | AEO 8.0 | COMB 7.70
+/car-battery-guide | SEO 7.8 | AEO 8.0 | COMB 7.90
+/contact | SEO 7.4 | AEO 7.2 | COMB 7.30
+/deep-cycle | SEO 7.0 | AEO 7.1 | COMB 7.05
+/disclosure | SEO 6.5 | AEO 7.0 | COMB 6.75
+/efb-battery | SEO 8.2 | AEO 8.3 | COMB 8.25
+/emergency-battery-replacement | SEO 7.6 | AEO 7.5 | COMB 7.55
+/emergency-battery-replacement-alberton | SEO 7.4 | AEO 7.3 | COMB 7.35
+/faq | SEO 8.0 | AEO 8.9 | COMB 8.45
+/fitment | SEO 8.3 | AEO 8.1 | COMB 8.20
+/golf-cart-batteries | SEO 6.8 | AEO 6.5 | COMB 6.65
+/golf-cart-batteries/lead-acid | SEO 6.4 | AEO 6.2 | COMB 6.30
+/golf-cart-batteries/lithium-conversion | SEO 6.4 | AEO 6.2 | COMB 6.30
+/local | SEO 7.0 | AEO 6.8 | COMB 6.90
+/local/alberante | SEO 7.0 | AEO 7.1 | COMB 7.05
+/local/alberton-central | SEO 7.8 | AEO 7.6 | COMB 7.70
+/local/alberton-north | SEO 7.0 | AEO 7.1 | COMB 7.05
+/local/albertsdal | SEO 7.0 | AEO 7.1 | COMB 7.05
+/local/alrode | SEO 7.0 | AEO 7.1 | COMB 7.05
+/local/brackendowns | SEO 7.0 | AEO 7.1 | COMB 7.05
+/local/brackenhurst | SEO 7.0 | AEO 7.1 | COMB 7.05
+/local/eden-park | SEO 6.2 | AEO 6.0 | COMB 6.10
+/local/elandshaven | SEO 6.6 | AEO 6.5 | COMB 6.55
+/local/florentia | SEO 6.6 | AEO 6.5 | COMB 6.55
+/local/general-alberts-park | SEO 6.2 | AEO 6.0 | COMB 6.10
+/local/mayberry-park | SEO 6.2 | AEO 6.0 | COMB 6.10
+/local/meyersdal | SEO 7.8 | AEO 7.6 | COMB 7.70
+/local/new-redruth | SEO 7.8 | AEO 7.6 | COMB 7.70
+/local/newmarket-park | SEO 6.6 | AEO 6.5 | COMB 6.55
+/local/raceview | SEO 6.6 | AEO 6.5 | COMB 6.55
+/local/randhart | SEO 7.0 | AEO 7.1 | COMB 7.05
+/local/south-crest | SEO 6.6 | AEO 6.5 | COMB 6.55
+/local/verwoerdpark | SEO 6.6 | AEO 6.5 | COMB 6.55
+/login | SEO 0.0 | AEO 0.0 | COMB 0.00
+/mobile-battery-fitment-alberton | SEO 7.3 | AEO 7.2 | COMB 7.25
+/popia | SEO 6.2 | AEO 6.8 | COMB 6.50
+/privacy | SEO 6.0 | AEO 6.5 | COMB 6.25
+/products | SEO 7.5 | AEO 7.0 | COMB 7.25
+/products/all | SEO 6.5 | AEO 5.5 | COMB 6.00
+/products/brand/eco-plus | SEO 7.6 | AEO 7.4 | COMB 7.50
+/products/brand/enertec | SEO 7.6 | AEO 7.4 | COMB 7.50
+/products/brand/exide | SEO 7.6 | AEO 7.4 | COMB 7.50
+/products/brand/power-plus | SEO 7.6 | AEO 7.4 | COMB 7.50
+/products/brand/willard | SEO 7.6 | AEO 7.4 | COMB 7.50
+/products/exide-668p | SEO 7.8 | AEO 7.7 | COMB 7.75
+/products/id/101 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/102 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/104 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/108 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/109 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/110 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/113 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/114 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/117 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/118 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/120 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/121 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/124 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/125 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/126 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/129 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/132 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/136 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/143 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/154 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/155 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/156 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/157 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/158 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/159 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/160 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/161 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/162 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/163 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/164 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/165 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/166 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/167 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/168 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/169 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/170 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/171 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/172 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/173 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/174 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/175 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/176 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/177 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/178 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/179 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/180 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/181 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/182 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/183 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/184 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/185 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/201 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/202 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/203 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/204 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/205 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/206 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/207 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/208 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/209 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/210 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/211 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/212 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/213 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/214 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/215 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/216 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/217 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/218 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/219 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/220 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/221 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/222 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/223 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/224 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/225 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/226 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/227 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/228 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/229 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/230 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/231 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/232 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/233 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/234 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/235 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/236 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/237 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/238 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/239 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/301 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/302 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/303 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/304 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/305 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/306 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/307 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/308 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/309 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/310 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/311 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/312 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/313 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/314 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/315 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/316 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/317 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/318 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/319 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/320 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/321 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/322 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/323 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/324 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/325 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/326 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/327 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/328 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/329 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/330 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/331 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/332 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/333 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/334 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/335 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/336 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/337 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/683 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/689 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/696 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/697 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/698 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/699 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/700 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/701 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/702 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/703 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/704 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/705 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/706 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/707 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/708 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/709 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/710 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/711 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/712 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/713 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/714 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/715 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/716 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/717 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/718 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/719 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/720 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/721 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/722 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/723 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/724 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/725 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/726 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/727 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/728 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/729 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/730 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/731 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/732 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/733 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/734 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/735 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/738 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/id/740 | SEO 7.0 | AEO 6.8 | COMB 6.90
+/products/results | SEO 2.0 | AEO 1.5 | COMB 1.75
+/products/size/12n10-3a | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n12a-4a-1 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n14-3a | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n14-3b | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n5-3b | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n7-3b | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n7-4a | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n7a-3a | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n9-3b | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/12n9-4m-1 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/610c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/611c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/612 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/612ce | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/612efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/615 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/615c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/616 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/616b | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/616c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/616cs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/618 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/619 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/619ce | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/621 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/621c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/621efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/622 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/622c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/626ce | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/628 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/628-9 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/628ce | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/630 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/630c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/631 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/631c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/634 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/634c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/634st | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/636 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/636c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/636cs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/636st | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/638 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/638c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/639 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/639c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/639efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/640ce | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/643 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/646 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/646agm | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/646ce | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/646efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/647-651 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/650 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/650c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/650cr | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/650s | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/650sefb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/651c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/651cp | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/652 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/652agm | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/652c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/652cp | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/652efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/652ps | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/654c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/657 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/657c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/658 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/658agm | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/658c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/658efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/659 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/660agm | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/668 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/668agm | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/668efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/668p | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/669 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/669p | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/674stud | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/674term | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/680-3 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/681-2 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/682c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/683c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/685h | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/686c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/688 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/688c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/688cr | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/689 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/689c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/690c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/690cp | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/692c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/695agm | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/695cz | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/695efb | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/696 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/696c | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/696cz | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/70vrlacy | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/m24 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/u1-250 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/yb12al-a | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/yb14la-2 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/yb16cl-b | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/yb30cl-b | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/yt12a-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/yt9b-4 | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx12-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx14-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx14ah-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx14l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx16-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx20-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx20hl-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx20l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx30l | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx4l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx5l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx6-5l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx7a-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx7l-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytx9a-bs | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytz10s | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytz14s | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/size/ytz7s | SEO 6.4 | AEO 6.0 | COMB 6.20
+/products/type/automotive | SEO 7.2 | AEO 6.8 | COMB 7.00
+/products/type/deep-cycle | SEO 7.2 | AEO 6.8 | COMB 7.00
+/products/type/motorcycle | SEO 7.2 | AEO 6.8 | COMB 7.00
+/products/type/performance | SEO 7.2 | AEO 6.8 | COMB 7.00
+/products/type/truck-commercial | SEO 7.2 | AEO 6.8 | COMB 7.00
+/products/type/truck-motorcycle | SEO 7.2 | AEO 6.8 | COMB 7.00
+/products/willard-652 | SEO 7.8 | AEO 7.7 | COMB 7.75
+/products/willard-658 | SEO 7.8 | AEO 7.7 | COMB 7.75
+/proof/bmw-agm-battery-coding-meyersdal | SEO 7.3 | AEO 7.6 | COMB 7.45
+/proof/toyota-hilux-battery-replacement-alberton | SEO 7.3 | AEO 7.6 | COMB 7.45
+/proof/truck-battery-fitment-alrode | SEO 7.3 | AEO 7.6 | COMB 7.45
+/quote | SEO 5.5 | AEO 5.0 | COMB 5.25
+/recycle-battery | SEO 7.2 | AEO 7.4 | COMB 7.30
+/reviews | SEO 6.8 | AEO 6.5 | COMB 6.65
+/services | SEO 8.0 | AEO 7.8 | COMB 7.90
+/services/battery-fitment/meyersdal | SEO 6.9 | AEO 6.7 | COMB 6.80
+/services/emergency-jump-start/alberante | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/alberton | SEO 6.2 | AEO 6.2 | COMB 6.20
+/services/emergency-jump-start/alberton-central | SEO 6.2 | AEO 6.2 | COMB 6.20
+/services/emergency-jump-start/alberton-north | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/albertsdal | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/alrode | SEO 6.2 | AEO 6.2 | COMB 6.20
+/services/emergency-jump-start/brackendowns | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/brackenhurst | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/eden-park | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/elandshaven | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/florentia | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/general-alberts-park | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/mayberry-park | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/meyersdal | SEO 6.2 | AEO 6.2 | COMB 6.20
+/services/emergency-jump-start/new-redruth | SEO 6.2 | AEO 6.2 | COMB 6.20
+/services/emergency-jump-start/newmarket-park | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/raceview | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/randhart | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/south-crest | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/emergency-jump-start/verwoerdpark | SEO 5.8 | AEO 5.9 | COMB 5.85
+/services/free-battery-testing/alberante | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/alberton | SEO 7.2 | AEO 7.5 | COMB 7.35
+/services/free-battery-testing/alberton-central | SEO 7.2 | AEO 7.5 | COMB 7.35
+/services/free-battery-testing/alberton-north | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/albertsdal | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/alrode | SEO 7.2 | AEO 7.5 | COMB 7.35
+/services/free-battery-testing/brackendowns | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/brackenhurst | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/eden-park | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/elandshaven | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/florentia | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/general-alberts-park | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/mayberry-park | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/meyersdal | SEO 7.2 | AEO 7.5 | COMB 7.35
+/services/free-battery-testing/new-redruth | SEO 7.2 | AEO 7.5 | COMB 7.35
+/services/free-battery-testing/newmarket-park | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/raceview | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/randhart | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/south-crest | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/free-battery-testing/verwoerdpark | SEO 6.8 | AEO 7.2 | COMB 7.00
+/services/mobile-battery-replacement/alberante | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/alberton | SEO 6.4 | AEO 6.5 | COMB 6.45
+/services/mobile-battery-replacement/alberton-central | SEO 6.4 | AEO 6.5 | COMB 6.45
+/services/mobile-battery-replacement/alberton-north | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/albertsdal | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/alrode | SEO 6.4 | AEO 6.5 | COMB 6.45
+/services/mobile-battery-replacement/brackendowns | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/brackenhurst | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/eden-park | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/elandshaven | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/florentia | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/general-alberts-park | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/mayberry-park | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/meyersdal | SEO 6.4 | AEO 6.5 | COMB 6.45
+/services/mobile-battery-replacement/new-redruth | SEO 6.4 | AEO 6.5 | COMB 6.45
+/services/mobile-battery-replacement/newmarket-park | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/raceview | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/randhart | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/south-crest | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/mobile-battery-replacement/verwoerdpark | SEO 6.0 | AEO 6.2 | COMB 6.10
+/services/truck-battery-fitment/alrode | SEO 7.4 | AEO 7.1 | COMB 7.25
+/start-stop-battery | SEO 8.4 | AEO 8.5 | COMB 8.45
+/studio | SEO 0.0 | AEO 0.0 | COMB 0.00
+/studio/marketing | SEO 0.0 | AEO 0.0 | COMB 0.00
+/terms | SEO 6.0 | AEO 6.2 | COMB 6.10
+/test-map-hidden | SEO 0.5 | AEO 0.0 | COMB 0.25
+/testing | SEO 8.5 | AEO 8.7 | COMB 8.60
+/vehicles/audi | SEO 7.2 | AEO 7.0 | COMB 7.10
+/vehicles/audi/q5-tdi | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/audi/q7-tdi | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/bmw | SEO 7.5 | AEO 7.3 | COMB 7.40
+/vehicles/bmw/3-series-f30 | SEO 8.0 | AEO 8.1 | COMB 8.05
+/vehicles/ford | SEO 7.5 | AEO 7.3 | COMB 7.40
+/vehicles/ford/ranger-2-2-tdci | SEO 8.0 | AEO 8.1 | COMB 8.05
+/vehicles/land-rover | SEO 7.2 | AEO 7.0 | COMB 7.10
+/vehicles/land-rover/discovery-4 | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/land-rover/range-rover-sport | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/mercedes | SEO 7.5 | AEO 7.3 | COMB 7.40
+/vehicles/mercedes/c-class-w205 | SEO 8.0 | AEO 8.1 | COMB 8.05
+/vehicles/suzuki | SEO 7.2 | AEO 7.0 | COMB 7.10
+/vehicles/suzuki/swift-1-2 | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/toyota | SEO 7.5 | AEO 7.3 | COMB 7.40
+/vehicles/toyota/corolla-cross | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/toyota/fortuner-2-8-gd6 | SEO 8.0 | AEO 8.1 | COMB 8.05
+/vehicles/toyota/hilux-3-0-d4d | SEO 8.0 | AEO 8.1 | COMB 8.05
+/vehicles/toyota/land-cruiser-200 | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/volkswagen | SEO 7.5 | AEO 7.3 | COMB 7.40
+/vehicles/volkswagen/amarok-btdi | SEO 7.4 | AEO 7.5 | COMB 7.45
+/vehicles/volkswagen/polo-vivo | SEO 8.0 | AEO 8.1 | COMB 8.05
+/visit | SEO 8.8 | AEO 8.6 | COMB 8.70
+/warranty | SEO 8.1 | AEO 8.0 | COMB 8.05
+/why-car-batteries-fail | SEO 7.5 | AEO 7.8 | COMB 7.65
+
+END OF SCORECARD
+Total rows: 712
