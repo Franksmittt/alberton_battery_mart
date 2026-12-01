@@ -8,6 +8,8 @@ const DISALLOW = [
   "/api/admin/",
   "/studio/",
   "/private/",
+  "/test-map-hidden",
+  "/test-map-hidden/",
   "/*?sort=*",
   "/*?filter=*",
   "/*?page=*",

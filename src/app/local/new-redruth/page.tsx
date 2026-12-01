@@ -20,8 +20,8 @@ import {
 
 // --- SEO: Hyper-Local Metadata ---
 export const metadata: Metadata = {
-  title: 'Mobile Battery Replacement New Redruth',
-  description: 'Fast, on-site mobile battery replacement for New Redruth. We come to you with Willard & Exide batteries. Free fitment & alternator testing.',
+  title: 'Car Batteries for New Redruth Drivers | Drive-In Fitment at 28 St Columb Rd',
+  description: 'Drive-in car batteries for New Redruth at 28 St Columb Rd Redruth. We come to you with Willard & Exide batteries. Free fitment & alternator testing.',
   keywords: [
     'battery replacement New Redruth',
     'mobile battery service New Redruth',
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     'battery shop New Redruth',
   ],
   openGraph: {
-    title: 'Mobile Battery Replacement New Redruth',
-    description: 'Fast, on-site mobile battery replacement for New Redruth. We come to you. Free fitment & alternator testing.',
+    title: 'Car Batteries for New Redruth Drivers | Drive-In Fitment at 28 St Columb Rd',
+    description: 'Drive-in car batteries for New Redruth at 28 St Columb Rd Redruth. We come to you. Free fitment & alternator testing.',
     url: 'https://www.albertonbatterymart.co.za/local/new-redruth',
     type: 'website',
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
         url: '/images/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Mobile Battery Service New Redruth - Alberton Battery Mart',
+        alt: 'Drive-in battery shop for New Redruth - Alberton Battery Mart',
       },
     ],
     locale: 'en_ZA',
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mobile Battery Replacement New Redruth',
-    description: 'Fast, on-site mobile battery replacement for New Redruth. We come to you. Free fitment & alternator testing.',
+    title: 'Car Batteries for New Redruth Drivers | Drive-In Fitment at 28 St Columb Rd',
+    description: 'Drive-in car batteries for New Redruth at 28 St Columb Rd Redruth. We come to you. Free fitment & alternator testing.',
     images: ['/images/og-image.jpg'],
   },
   alternates: {
@@ -85,7 +85,7 @@ export default function NewRedruthPage() {
       },
       ...STRUCTURED_AREA_SERVED,
     ],
-    serviceType: "Mobile Battery Replacement & Store-Based Service",
+    serviceType: "Drive-In Battery Testing & Fitment",
   };
 
   return (
@@ -96,13 +96,13 @@ export default function NewRedruthPage() {
       <section className="bg-card border-b border-border py-20">
         <div className="container text-center max-w-4xl space-y-6">
           <span className="text-battery font-bold text-lg uppercase">
-            Hyper-Local Service: New Redruth
+            Drive-In Battery Shop in New Redruth
           </span>
           <h1 className="text-5xl md:text-6xl font-extrabold text-foreground">
-            Mobile Battery Replacement in <span className="text-battery">New Redruth</span>
+            Car Batteries for <span className="text-battery">New Redruth</span> — Free Test & Same-Day Fitment Near You
           </h1>
           <p className="text-xl text-muted-foreground">
-            Stuck at home or the office in New Redruth? Our mobile team brings the store to you. We provide fast, on-site battery testing and expert fitment for your car, truck, or bike.
+            You are already next door to the shop. Drive in to 28 St Columb Rd for a free Midtronics test and same-day fitment. Mobile callout is only needed if the vehicle cannot move.
           </p>
           <Button asChild size="xl" variant="battery" className="shadow-lg" trackingId="local-new-redruth-call">
             <a href={`tel:${EMERGENCY_PHONE_LINK}`} className="flex items-center space-x-3 mx-auto">
@@ -166,11 +166,11 @@ export default function NewRedruthPage() {
           answers={[
             {
               question: "How fast is mobile battery service in New Redruth?",
-              answer: "Our mobile unit typically reaches New Redruth addresses (St Columb Rd, Penzance St, etc.) within 30-45 minutes since we're based here. We carry Willard and Exide batteries in stock for immediate fitment.",
+              answer: "Our mobile unit reaches New Redruth addresses (St Columb Rd, Penzance St, etc.) typically within 35–50 minutes since we're based here. We carry Willard and Exide batteries in stock for immediate fitment.",
             },
             {
               question: "Can I visit your store in New Redruth instead?",
-              answer: "Yes! Our main store is at 28 St Columb Rd, New Redruth. Walk-ins welcome Mon-Fri 8am-5pm, Sat 8am-1pm. We also offer free battery testing and diagnostics at the store.",
+              answer: "Yes! Our main store is at 28 St Columb Rd, New Redruth. Walk-ins welcome Mon–Fri 08:00–17:00, Sat 08:00–12:00. We also offer free battery testing and diagnostics at the store.",
             },
             {
               question: "Do you test alternators during mobile callouts in New Redruth?",

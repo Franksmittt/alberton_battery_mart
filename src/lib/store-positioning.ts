@@ -12,9 +12,9 @@ export const PAGE_COPY = {
       "Independent multi-brand battery shop at 28 St Columb Rd, New Redruth. Willard, Exide, Enertec, free testing, and same-day fitment. Call 010 109 6211.",
   },
   contact: {
-    title: "Visit Alberton Battery Mart | 28 St Columb Rd Hours",
+    title: "Contact Alberton Battery Mart | Call, WhatsApp & Form",
     description:
-      "Walk in at 28 St Columb Rd, New Redruth. Phones from 07:30, shop 08:00–17:00 weekdays, Saturday 08:00–12:00. Call 010 109 6211.",
+      "Call 010 109 6211, WhatsApp 082 304 6926, or send a quote form. Store hours and map live on our Visit page at 28 St Columb Rd, New Redruth.",
   },
   services: {
     title: "Battery Testing & Fitment in Alberton | Drive-In Shop",

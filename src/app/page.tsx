@@ -12,6 +12,7 @@ import { DriveInProcess } from "@/components/store/DriveInProcess";
 import { PAGE_COPY } from "@/lib/store-positioning";
 import { PARKING_COPY } from "@/data/drive-in";
 import {
+  HOME_PAGE_H1,
   SITE_TAGLINE,
   STORE_ADDRESS_LINE,
   STORE_HOURS_DISPLAY,
@@ -69,19 +70,19 @@ export const metadata: Metadata = {
 export default function Home() {
   const heroCopyVariants = {
     control: {
-      heading: "What battery are you looking for?",
+      heading: HOME_PAGE_H1,
       subheading:
-        "Walk in at 28 St Columb Rd, New Redruth. Check live Alberton stock, get a free Midtronics test, and leave with a fitted battery.",
+        "Walk in at 28 St Columb Rd, New Redruth — one turn off Voortrekker. Free Midtronics test, scrap-fitted pricing, Willard, Exide & Enertec in stock.",
     },
     urgency: {
-      heading: "Dead battery? Drive in. We test first.",
+      heading: HOME_PAGE_H1,
       subheading:
-        "Search by vehicle, size, or brand, then pull in at New Redruth. Same-day fitment when the test says you need one.",
+        "Dead battery? If the car can move, drive to New Redruth now. Search stock below, then pull in for same-day fitment when the test says you need one.",
     },
     trust: {
-      heading: "Find a battery that fits right the first time.",
+      heading: HOME_PAGE_H1,
       subheading:
-        "Named brands on the shelf, warranty months on the invoice, and diagnostics before anyone opens a box.",
+        "Named brands on the shelf, warranty months on the invoice, and a free 3-point Midtronics test before anyone opens a box.",
     },
   } as const;
 

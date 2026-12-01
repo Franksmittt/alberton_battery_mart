@@ -6,7 +6,7 @@ Services:
 
 - Free battery, starter, and alternator testing
 - Same-day in-store fitment
-- Mobile battery replacement (callout fee for travel; testing and fitment free)
+- Mobile battery replacement (standard travel fee confirmed before dispatch; testing and fitment free with battery purchase)
 - AGM / EFB supply and BMS coding
 - Truck and fleet batteries
 - Motorcycle batteries (Enertec)

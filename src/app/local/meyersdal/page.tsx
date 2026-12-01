@@ -20,8 +20,8 @@ import {
 
 // --- SEO: Hyper-Local Metadata ---
 export const metadata: Metadata = {
-  title: 'Mobile Battery Replacement Meyersdal',
-  description: 'Fast, on-site mobile battery replacement for Meyersdal. We come to you with Willard & Exide batteries. Free fitment & alternator testing.',
+  title: 'Car Batteries for Meyersdal Drivers | Drive-In Fitment at 28 St Columb Rd',
+  description: 'Drive-in car batteries for Meyersdal at 28 St Columb Rd. We come to you with Willard & Exide batteries. Free fitment & alternator testing.',
   keywords: [
     'battery replacement Meyersdal',
     'mobile battery service Meyersdal',
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     'AGM battery fitment Meyersdal',
   ],
   openGraph: {
-    title: 'Mobile Battery Replacement Meyersdal',
-    description: 'Fast, on-site mobile battery replacement for Meyersdal. We come to you. Free fitment & alternator testing.',
+    title: 'Car Batteries for Meyersdal Drivers | Drive-In Fitment at 28 St Columb Rd',
+    description: 'Drive-in car batteries for Meyersdal at 28 St Columb Rd. We come to you. Free fitment & alternator testing.',
     url: 'https://www.albertonbatterymart.co.za/local/meyersdal',
     type: 'website',
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
         url: '/images/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Mobile Battery Service Meyersdal - Alberton Battery Mart',
+        alt: 'Drive-in battery shop for Meyersdal - Alberton Battery Mart',
       },
     ],
     locale: 'en_ZA',
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mobile Battery Replacement Meyersdal',
-    description: 'Fast, on-site mobile battery replacement for Meyersdal. We come to you. Free fitment & alternator testing.',
+    title: 'Car Batteries for Meyersdal Drivers | Drive-In Fitment at 28 St Columb Rd',
+    description: 'Drive-in car batteries for Meyersdal at 28 St Columb Rd. We come to you. Free fitment & alternator testing.',
     images: ['/images/og-image.jpg'],
   },
   alternates: {
@@ -66,7 +66,7 @@ export default function MeyersdalPage() {
     "@type": ["LocalBusiness", "AutoPartsStore", "AutoRepair"],
     "@id": LOCAL_BUSINESS_ID,
     name: "Alberton Battery Mart",
-    description: "Mobile battery replacement and premium AGM fitment service for Meyersdal, Meyersdal Eco Estate, and surrounding areas",
+    description: "Drive-in car battery testing and fitment for Meyersdal customers, Meyersdal Eco Estate, and surrounding areas",
     address: {
       "@type": "PostalAddress",
       ...BUSINESS_ADDRESS,
@@ -89,7 +89,7 @@ export default function MeyersdalPage() {
       },
       ...STRUCTURED_AREA_SERVED,
     ],
-    serviceType: "Mobile Battery Replacement & Premium AGM Fitment",
+    serviceType: "Drive-In Battery Testing & Fitment",
   };
 
   return (
@@ -100,13 +100,13 @@ export default function MeyersdalPage() {
       <section className="bg-card border-b border-border py-20">
         <div className="container text-center max-w-4xl space-y-6">
           <span className="text-battery font-bold text-lg uppercase">
-            Hyper-Local Service: Meyersdal
+            Drive-In Battery Shop for Meyersdal
           </span>
           <h1 className="text-5xl md:text-6xl font-extrabold text-foreground">
-            Mobile Battery Replacement in <span className="text-battery">Meyersdal</span>
+            Car Batteries for <span className="text-battery">Meyersdal</span> — Free Test & Same-Day Fitment Near You
           </h1>
           <p className="text-xl text-muted-foreground">
-            Stuck at home in the Meyersdal Eco Estate or near the Virgin Active? Our mobile team brings the store to you. We provide fast, on-site battery testing and expert fitment.
+            Meyersdal drivers: the fastest honest option is drive-in at 28 St Columb Rd, New Redruth — free Midtronics test and same-day fitment. Mobile callout is the stranded backup if the car cannot move (typically 45–60 minutes).
           </p>
           <Button asChild size="xl" variant="battery" className="shadow-lg" trackingId="local-meyersdal-call">
             <a href={`tel:${EMERGENCY_PHONE_LINK}`} className="flex items-center space-x-3 mx-auto">
@@ -178,7 +178,7 @@ export default function MeyersdalPage() {
             },
             {
               question: "Can I visit your store instead of mobile service?",
-              answer: "Absolutely. Our main store at 28 St Columb Rd, New Redruth is just a short drive from Meyersdal. Walk-ins welcome Mon-Fri 8am-5pm, Sat 8am-1pm.",
+              answer: "Absolutely. Our main store at 28 St Columb Rd, New Redruth is just a short drive from Meyersdal. Walk-ins welcome Mon–Fri 08:00–17:00, Sat 08:00–12:00.",
             },
           ]}
         />

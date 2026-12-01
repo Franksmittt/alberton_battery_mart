@@ -12,7 +12,7 @@ Up to 36 months on premium batteries (Willard EFB, Enertec AGM) and at least 12 
 
 ## Is the mobile callout service free?
 
-Callout includes a travel fee. Battery testing and fitment are free. You pay for the battery plus the callout fee. Drive-in is faster if the car can reach New Redruth.
+Driving in to 28 St Columb Rd, New Redruth includes 100% free Midtronics testing and free battery fitment. If your vehicle cannot move and you require a mobile callout in Alberton, a standard callout travel fee applies (confirmed upfront on the phone before dispatch), while testing and fitment remain free with your battery purchase. Drive-in is faster if the car can reach New Redruth.
 
 ## Do you only sell car batteries?
 

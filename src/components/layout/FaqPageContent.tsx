@@ -26,7 +26,8 @@ const faqItems = [
   },
   {
     question: "Is the mobile callout service free?",
-    answer: "Callout includes a travel fee. **Testing and fitment are free.** You pay for the battery plus the callout. The shop floor is still the fastest option if the car can get to New Redruth.",
+    answer:
+      "Driving in to **28 St Columb Rd, New Redruth** includes 100% free Midtronics testing and free battery fitment. If your vehicle cannot move and you need a mobile callout in Alberton, a **standard callout travel fee** applies (confirmed upfront on the phone before dispatch), while testing and fitment remain free with your battery purchase. The shop floor is still the fastest option when the car can get to New Redruth.",
   },
   {
     question: "How do I know if my alternator is faulty?",
